@@ -1,8 +1,8 @@
 command_id: 6F1.612.224300|e=12,fc=1,f=2017-
 test_cases:
 - expected_values:
-    5SERIES_ET: 32.55
-  response: 612F1056243000BF1
+    5SERIES_ET: 19.05
+  response: 612F1056243000B6A
 - expected_values:
     5SERIES_ET: 33.65
   response: 612F1056243000BFC
