@@ -8,6 +8,11 @@ test_cases:
     7E804410C0000
 - expected_values:
     RPM: 0
+  response: |-
+    7E803411159
+    7E804410C0000
+- expected_values:
+    RPM: 0
   response: 7E804410C0000
 - expected_values:
     RPM: 0
