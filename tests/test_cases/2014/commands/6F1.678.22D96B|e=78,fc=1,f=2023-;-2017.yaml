@@ -9,3 +9,6 @@ test_cases:
 - expected_values:
     5SERIES_IHX_AAT: 26
   response: 678F10562D96B0084
+- expected_values:
+    5SERIES_IHX_AAT: 27.5
+  response: 678F10562D96B0087
