@@ -1,5 +1,11 @@
 command_id: 6F1.612.22583B|e=12,fc=1
 test_cases:
 - expected_values:
+    5SERIES_FUEL_TANK2: 0
+  response: 612F10462583B00
+- expected_values:
+    5SERIES_FUEL_TANK2: 24
+  response: 612F10462583B18
+- expected_values:
     5SERIES_FUEL_TANK2: 27
   response: 612F10462583B1B
