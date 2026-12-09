@@ -10,5 +10,5 @@ test_cases:
     5SERIES_ET: 59.35
   response: 612F1056243000CFD
 - expected_values:
-    5SERIES_ET: 90.65
-  response: 612F1056243000E36
+    5SERIES_ET: 85.95
+  response: 612F1056243000E07
