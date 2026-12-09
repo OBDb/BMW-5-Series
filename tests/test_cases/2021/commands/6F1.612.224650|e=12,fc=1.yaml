@@ -1,0 +1,8 @@
+command_id: 6F1.612.224650|e=12,fc=1
+test_cases:
+- expected_values:
+    5SERIES_4650: 16.5
+  response: 612F10462465056
+- expected_values:
+    5SERIES_4650: 87
+  response: 612F104624650B4

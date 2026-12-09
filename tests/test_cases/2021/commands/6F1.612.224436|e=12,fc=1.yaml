@@ -1,0 +1,14 @@
+command_id: 6F1.612.224436|e=12,fc=1
+test_cases:
+- expected_values:
+    5SERIES_4436: 1008
+  response: 612F10562443603F0
+- expected_values:
+    5SERIES_4436: 1027
+  response: 612F1056244360403
+- expected_values:
+    5SERIES_4436: 4095
+  response: 612F1056244360FFF
+- expected_values:
+    5SERIES_4436: 5157
+  response: 612F1056244361425

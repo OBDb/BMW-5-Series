@@ -1,0 +1,14 @@
+command_id: 6F1.612.225640|e=12,fc=1
+test_cases:
+- expected_values:
+    5SERIES_LAMBDA_PROBE: 1.00269
+  response: 612F105625640100B
+- expected_values:
+    5SERIES_LAMBDA_PROBE: 1.0166
+  response: 612F1056256401044
+- expected_values:
+    5SERIES_LAMBDA_PROBE: 1.021
+  response: 612F1056256401056
+- expected_values:
+    5SERIES_LAMBDA_PROBE: 1.02856
+  response: 612F1056256401075
