@@ -7,5 +7,5 @@ test_cases:
     5SERIES_RPM: 1919.5
   response: 612F1056248070EFF
 - expected_values:
-    5SERIES_RPM: 4464
-  response: 612F10562480722E0
+    5SERIES_RPM: 4863.5
+  response: 612F10562480725FF

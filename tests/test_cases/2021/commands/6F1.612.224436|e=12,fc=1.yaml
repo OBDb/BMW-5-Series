@@ -4,11 +4,11 @@ test_cases:
     5SERIES_4436: 1008
   response: 612F10562443603F0
 - expected_values:
-    5SERIES_4436: 1027
-  response: 612F1056244360403
+    5SERIES_4436: 1026
+  response: 612F1056244360402
 - expected_values:
     5SERIES_4436: 4095
   response: 612F1056244360FFF
 - expected_values:
-    5SERIES_4436: 5157
-  response: 612F1056244361425
+    5SERIES_4436: 5386
+  response: 612F105624436150A
