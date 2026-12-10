@@ -24,7 +24,7 @@ test_cases:
     5SERIES_B_MODE: 0
   response: |-
     630F1100A62DB57FFFF
-    630F121FC4A000003FF
+    630F121FB50000603FF
 - expected_values:
     5SERIES_B_MODE: 0
   response: |-

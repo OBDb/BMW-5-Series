@@ -6,3 +6,6 @@ test_cases:
 - expected_values:
     5SERIES_MISFIRE_CNT_4B30: 1
   response: 612F105624B300001
+- expected_values:
+    5SERIES_MISFIRE_CNT_4B30: 4
+  response: 612F105624B300004
