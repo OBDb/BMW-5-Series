@@ -4,8 +4,8 @@ test_cases:
     5SERIES_COOLANT_FILT: 16.45
   response: 612F105624A210B50
 - expected_values:
-    5SERIES_COOLANT_FILT: 84.85
-  response: 612F105624A210DFC
+    5SERIES_COOLANT_FILT: 85.05
+  response: 612F105624A210DFE
 - expected_values:
     5SERIES_COOLANT_FILT: 85.25
   response: 612F105624A210E00

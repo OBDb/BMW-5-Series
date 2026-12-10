@@ -4,8 +4,8 @@ test_cases:
     5SERIES_PEDAL_POS: 0
   response: 612F10562480B0000
 - expected_values:
-    5SERIES_PEDAL_POS: 71.85059
-  response: 612F10562480B16FE
+    5SERIES_PEDAL_POS: 46.85059
+  response: 612F10562480B0EFE
 - expected_values:
     5SERIES_PEDAL_POS: 81.78711
   response: 612F10562480B1A2C
