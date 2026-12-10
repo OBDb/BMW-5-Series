@@ -7,8 +7,8 @@ test_cases:
     5SERIES_ET: 34.25
   response: 612F1056243000C02
 - expected_values:
-    5SERIES_ET: 85.05
-  response: 612F1056243000DFE
+    5SERIES_ET: 59.55
+  response: 612F1056243000CFF
 - expected_values:
     5SERIES_ET: 85.95
   response: 612F1056243000E07
