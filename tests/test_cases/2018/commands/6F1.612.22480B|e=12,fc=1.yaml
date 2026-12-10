@@ -1,0 +1,23 @@
+command_id: 6F1.612.22480B|e=12,fc=1
+test_cases:
+- expected_values:
+    5SERIES_PEDAL_POS: 0
+  response: 612F10562480B0000
+- expected_values:
+    5SERIES_PEDAL_POS: 2.47803
+  response: 612F10562480B00CB
+- expected_values:
+    5SERIES_PEDAL_POS: 3.79639
+  response: 612F10562480B0137
+- expected_values:
+    5SERIES_PEDAL_POS: 6.44531
+  response: 612F10562480B0210
+- expected_values:
+    5SERIES_PEDAL_POS: 15.55176
+  response: 612F10562480B04FA
+- expected_values:
+    5SERIES_PEDAL_POS: 23.33984
+  response: 612F10562480B0778
+- expected_values:
+    5SERIES_PEDAL_POS: 44.36035
+  response: 612F10562480B0E32

@@ -1,0 +1,8 @@
+command_id: 6F1.612.225890|e=12,fc=1
+test_cases:
+- expected_values:
+    5SERIES_COOLANT_OUTLET: 13.5
+  response: 612F10462589052
+- expected_values:
+    5SERIES_COOLANT_OUTLET: 69
+  response: 612F1046258909C
