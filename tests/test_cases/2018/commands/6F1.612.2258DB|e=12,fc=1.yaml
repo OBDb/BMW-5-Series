@@ -7,5 +7,8 @@ test_cases:
     5SERIES_MISFIRE_CNT_TOTAL: 1
   response: 612F1056258DB0001
 - expected_values:
+    5SERIES_MISFIRE_CNT_TOTAL: 2
+  response: 612F1056258DB0002
+- expected_values:
     5SERIES_MISFIRE_CNT_TOTAL: 4
   response: 612F1056258DB0004
