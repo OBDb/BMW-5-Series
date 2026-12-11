@@ -4,6 +4,9 @@ test_cases:
     5SERIES_BATTERY_V: 12.5
   response: 612F10562586A0271
 - expected_values:
+    5SERIES_BATTERY_V: 14.52
+  response: 612F10562586A02D6
+- expected_values:
     5SERIES_BATTERY_V: 14.72
   response: 612F10562586A02E0
 - expected_values:

@@ -4,11 +4,11 @@ test_cases:
     5SERIES_EGT_BEHIND_CAT: -40
   response: 612F10562589608B7
 - expected_values:
-    5SERIES_EGT_BEHIND_CAT: 288.45
-  response: 612F10562589615F0
-- expected_values:
     5SERIES_EGT_BEHIND_CAT: 418.55
   response: 612F1056258961B05
 - expected_values:
-    5SERIES_EGT_BEHIND_CAT: 500.45
-  response: 612F1056258961E38
+    5SERIES_EGT_BEHIND_CAT: 519.05
+  response: 612F1056258961EF2
+- expected_values:
+    5SERIES_EGT_BEHIND_CAT: 529.65
+  response: 612F1056258961F5C

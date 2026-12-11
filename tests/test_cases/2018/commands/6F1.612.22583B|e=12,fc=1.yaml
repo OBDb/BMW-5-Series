@@ -4,6 +4,12 @@ test_cases:
     5SERIES_FUEL_TANK2: 0
   response: 612F10462583B00
 - expected_values:
+    5SERIES_FUEL_TANK2: 13
+  response: 612F10462583B0D
+- expected_values:
+    5SERIES_FUEL_TANK2: 14
+  response: 612F10462583B0E
+- expected_values:
     5SERIES_FUEL_TANK2: 15
   response: 612F10462583B0F
 - expected_values:
