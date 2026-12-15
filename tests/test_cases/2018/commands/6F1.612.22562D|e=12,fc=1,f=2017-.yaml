@@ -1,0 +1,11 @@
+command_id: 6F1.612.22562D|e=12,fc=1,f=2017-
+test_cases:
+- expected_values:
+    5SERIES_BASIC_ELECTRICAL: 0
+  response: 612F10562562D0000
+- expected_values:
+    5SERIES_BASIC_ELECTRICAL: 55
+  response: 612F10562562D0037
+- expected_values:
+    5SERIES_BASIC_ELECTRICAL: 65
+  response: 612F10562562D0041

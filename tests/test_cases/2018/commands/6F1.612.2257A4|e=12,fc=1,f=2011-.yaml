@@ -1,0 +1,12 @@
+command_id: 6F1.612.2257A4|e=12,fc=1,f=2011-
+test_cases:
+- expected_values:
+    5SERIES_TOT_NUM_STARTS_LAST: 33218
+  response: |-
+    612F110076257A40000
+    612F12181C2FFFFFFFF
+- expected_values:
+    5SERIES_TOT_NUM_STARTS_LAST: 33219
+  response: |-
+    612F110076257A40000
+    612F12181C3FFFFFFFF

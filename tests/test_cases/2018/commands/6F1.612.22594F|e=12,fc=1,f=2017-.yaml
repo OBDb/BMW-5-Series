@@ -1,0 +1,14 @@
+command_id: 6F1.612.22594F|e=12,fc=1,f=2017-
+test_cases:
+- expected_values:
+    5SERIES_ACT_SPD_12: 0
+  response: 612F10462594F00
+- expected_values:
+    5SERIES_ACT_SPD_12: 640
+  response: 612F10462594F20
+- expected_values:
+    5SERIES_ACT_SPD_12: 780
+  response: 612F10462594F27
+- expected_values:
+    5SERIES_ACT_SPD_12: 1520
+  response: 612F10462594F4C

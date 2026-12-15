@@ -1,0 +1,14 @@
+command_id: 6F1.612.224B52|e=12,fc=1,f=2017-
+test_cases:
+- expected_values:
+    5SERIES_CYL_SPECIFIC_ANGULAR_3: 3.5
+  response: 612F105624B520038
+- expected_values:
+    5SERIES_CYL_SPECIFIC_ANGULAR_3: -4.0625
+  response: 612F105624B52FFBF
+- expected_values:
+    5SERIES_CYL_SPECIFIC_ANGULAR_3: -3.375
+  response: 612F105624B52FFCA
+- expected_values:
+    5SERIES_CYL_SPECIFIC_ANGULAR_3: -0.0625
+  response: 612F105624B52FFFF

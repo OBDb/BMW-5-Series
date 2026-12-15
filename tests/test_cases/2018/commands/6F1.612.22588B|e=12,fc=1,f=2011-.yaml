@@ -1,0 +1,14 @@
+command_id: 6F1.612.22588B|e=12,fc=1,f=2011-
+test_cases:
+- expected_values:
+    5SERIES_TIME_AFTER_START: 0
+  response: 612F10562588B0000
+- expected_values:
+    5SERIES_TIME_AFTER_START: 39.83
+  response: 612F10562588B0F8F
+- expected_values:
+    5SERIES_TIME_AFTER_START: 105.47
+  response: 612F10562588B2933
+- expected_values:
+    5SERIES_TIME_AFTER_START: 234.84
+  response: 612F10562588B5BBC

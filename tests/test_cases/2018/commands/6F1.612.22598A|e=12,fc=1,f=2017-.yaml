@@ -1,0 +1,11 @@
+command_id: 6F1.612.22598A|e=12,fc=1,f=2017-
+test_cases:
+- expected_values:
+    5SERIES_OUTPUT_CURRENT_ELEC: 0
+  response: 612F10562598A0000
+- expected_values:
+    5SERIES_OUTPUT_CURRENT_ELEC: 61.25
+  response: 612F10562598A01EA
+- expected_values:
+    5SERIES_OUTPUT_CURRENT_ELEC: 80
+  response: 612F10562598A0280

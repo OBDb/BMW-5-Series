@@ -1,0 +1,14 @@
+command_id: 6F1.612.2258F6|e=12,fc=1,f=2011-
+test_cases:
+- expected_values:
+    5SERIES_TGT_V_VVT_POS: 0.07578
+  response: 612F1056258F60061
+- expected_values:
+    5SERIES_TGT_V_VVT_POS: 0.3
+  response: 612F1056258F60180
+- expected_values:
+    5SERIES_TGT_V_VVT_POS: 0.8
+  response: 612F1056258F60400
+- expected_values:
+    5SERIES_TGT_V_VVT_POS: 1.83438
+  response: 612F1056258F6092C

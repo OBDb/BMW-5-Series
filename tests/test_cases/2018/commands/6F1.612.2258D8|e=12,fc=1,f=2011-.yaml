@@ -1,0 +1,11 @@
+command_id: 6F1.612.2258D8|e=12,fc=1,f=2011-
+test_cases:
+- expected_values:
+    5SERIES_THROTTLE_VLV_ANG_TGT_ACT: 0
+  response: 612F1056258D80000
+- expected_values:
+    5SERIES_THROTTLE_VLV_ANG_TGT_ACT: 0.31738
+  response: 612F1056258D8000D
+- expected_values:
+    5SERIES_THROTTLE_VLV_ANG_TGT_ACT: -0.41504
+  response: 612F1056258D8FFEF
