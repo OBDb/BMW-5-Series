@@ -7,5 +7,26 @@ test_cases:
     5SERIES_CTRL_DIFF_BOOST_P_1: -6.85
   response: 612F105624536FDDC
 - expected_values:
+    5SERIES_CTRL_DIFF_BOOST_P_1: -5.7625
+  response: 612F105624536FE33
+- expected_values:
+    5SERIES_CTRL_DIFF_BOOST_P_1: -3.0625
+  response: 612F105624536FF0B
+- expected_values:
+    5SERIES_CTRL_DIFF_BOOST_P_1: -1.1375
+  response: 612F105624536FFA5
+- expected_values:
+    5SERIES_CTRL_DIFF_BOOST_P_1: -0.375
+  response: 612F105624536FFE2
+- expected_values:
+    5SERIES_CTRL_DIFF_BOOST_P_1: -0.325
+  response: 612F105624536FFE6
+- expected_values:
+    5SERIES_CTRL_DIFF_BOOST_P_1: -0.1
+  response: 612F105624536FFF8
+- expected_values:
+    5SERIES_CTRL_DIFF_BOOST_P_1: -0.05
+  response: 612F105624536FFFC
+- expected_values:
     5SERIES_CTRL_DIFF_BOOST_P_1: -0.025
   response: 612F105624536FFFE

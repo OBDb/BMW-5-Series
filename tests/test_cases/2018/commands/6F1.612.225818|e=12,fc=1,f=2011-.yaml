@@ -12,3 +12,12 @@ test_cases:
 - expected_values:
     5SERIES_AIR_MASS_FLOW_12: 16
   response: 612F10462581804
+- expected_values:
+    5SERIES_AIR_MASS_FLOW_12: 72
+  response: 612F10462581812
+- expected_values:
+    5SERIES_AIR_MASS_FLOW_12: 84
+  response: 612F10462581815
+- expected_values:
+    5SERIES_AIR_MASS_FLOW_12: 112
+  response: 612F1046258181C

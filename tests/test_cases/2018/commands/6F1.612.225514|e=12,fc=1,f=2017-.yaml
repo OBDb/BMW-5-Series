@@ -1,8 +1,23 @@
 command_id: 6F1.612.225514|e=12,fc=1,f=2017-
 test_cases:
 - expected_values:
+    5SERIES_AAT_PHYSICAL_RAW: 7.46
+  response: 612F1056255140AF6
+- expected_values:
+    5SERIES_AAT_PHYSICAL_RAW: 9.46
+  response: 612F1056255140B0A
+- expected_values:
+    5SERIES_AAT_PHYSICAL_RAW: 12.46
+  response: 612F1056255140B28
+- expected_values:
+    5SERIES_AAT_PHYSICAL_RAW: 14.46
+  response: 612F1056255140B3C
+- expected_values:
     5SERIES_AAT_PHYSICAL_RAW: 16.46
   response: 612F1056255140B50
+- expected_values:
+    5SERIES_AAT_PHYSICAL_RAW: 20.96
+  response: 612F1056255140B7D
 - expected_values:
     5SERIES_AAT_PHYSICAL_RAW: 22.46
   response: 612F1056255140B8C
@@ -12,3 +27,6 @@ test_cases:
 - expected_values:
     5SERIES_AAT_PHYSICAL_RAW: 23.96
   response: 612F1056255140B9B
+- expected_values:
+    5SERIES_AAT_PHYSICAL_RAW: 24.96
+  response: 612F1056255140BA5

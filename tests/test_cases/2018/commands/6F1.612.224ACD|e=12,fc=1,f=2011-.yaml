@@ -4,8 +4,14 @@ test_cases:
     5SERIES_AIR_DAMPER_ACT_POS: 10000
   response: 612F105624ACD2710
 - expected_values:
+    5SERIES_AIR_DAMPER_ACT_POS: 10575
+  response: 612F105624ACD294F
+- expected_values:
     5SERIES_AIR_DAMPER_ACT_POS: 11500
   response: 612F105624ACD2CEC
 - expected_values:
     5SERIES_AIR_DAMPER_ACT_POS: 14300
   response: 612F105624ACD37DC
+- expected_values:
+    5SERIES_AIR_DAMPER_ACT_POS: 14403
+  response: 612F105624ACD3843

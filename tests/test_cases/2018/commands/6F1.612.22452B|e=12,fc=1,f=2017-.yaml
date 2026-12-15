@@ -4,11 +4,29 @@ test_cases:
     5SERIES_TGT_INT_SPREAD: 0
   response: 612F10562452B0000
 - expected_values:
+    5SERIES_TGT_INT_SPREAD: 64
+  response: 612F10562452B0280
+- expected_values:
+    5SERIES_TGT_INT_SPREAD: 67.9
+  response: 612F10562452B02A7
+- expected_values:
+    5SERIES_TGT_INT_SPREAD: 73.5
+  response: 612F10562452B02DF
+- expected_values:
+    5SERIES_TGT_INT_SPREAD: 81.5
+  response: 612F10562452B032F
+- expected_values:
+    5SERIES_TGT_INT_SPREAD: 91.9
+  response: 612F10562452B0397
+- expected_values:
     5SERIES_TGT_INT_SPREAD: 94.3
   response: 612F10562452B03AF
 - expected_values:
     5SERIES_TGT_INT_SPREAD: 95.9
   response: 612F10562452B03BF
+- expected_values:
+    5SERIES_TGT_INT_SPREAD: 99.9
+  response: 612F10562452B03E7
 - expected_values:
     5SERIES_TGT_INT_SPREAD: 106.3
   response: 612F10562452B0427

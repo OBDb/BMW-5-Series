@@ -4,11 +4,29 @@ test_cases:
     5SERIES_FUEL_T: -48
   response: 612F104624AD500
 - expected_values:
+    5SERIES_FUEL_T: 94.5
+  response: 612F104624AD5BE
+- expected_values:
+    5SERIES_FUEL_T: 95.25
+  response: 612F104624AD5BF
+- expected_values:
+    5SERIES_FUEL_T: 96
+  response: 612F104624AD5C0
+- expected_values:
+    5SERIES_FUEL_T: 96.75
+  response: 612F104624AD5C1
+- expected_values:
     5SERIES_FUEL_T: 98.25
   response: 612F104624AD5C3
 - expected_values:
+    5SERIES_FUEL_T: 99.75
+  response: 612F104624AD5C5
+- expected_values:
     5SERIES_FUEL_T: 100.5
   response: 612F104624AD5C6
+- expected_values:
+    5SERIES_FUEL_T: 101.25
+  response: 612F104624AD5C7
 - expected_values:
     5SERIES_FUEL_T: 102.75
   response: 612F104624AD5C9

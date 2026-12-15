@@ -4,11 +4,8 @@ test_cases:
     5SERIES_SENS_V_ELEC: 0
   response: 612F1056246530000
 - expected_values:
-    5SERIES_SENS_V_ELEC: 4.36157
-  response: 612F1056246530DF5
+    5SERIES_SENS_V_ELEC: 4.36768
+  response: 612F1056246530DFA
 - expected_values:
-    5SERIES_SENS_V_ELEC: 4.38843
-  response: 612F1056246530E0B
-- expected_values:
-    5SERIES_SENS_V_ELEC: 4.40063
-  response: 612F1056246530E15
+    5SERIES_SENS_V_ELEC: 4.37988
+  response: 612F1056246530E04

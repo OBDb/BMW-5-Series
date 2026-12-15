@@ -10,5 +10,17 @@ test_cases:
     5SERIES_ENG_COMPUTER_SUP_V: 14040
   response: 612F10562563402BE
 - expected_values:
+    5SERIES_ENG_COMPUTER_SUP_V: 14600
+  response: 612F10562563402DA
+- expected_values:
+    5SERIES_ENG_COMPUTER_SUP_V: 14660
+  response: 612F10562563402DD
+- expected_values:
+    5SERIES_ENG_COMPUTER_SUP_V: 14720
+  response: 612F10562563402E0
+- expected_values:
     5SERIES_ENG_COMPUTER_SUP_V: 14740
   response: 612F10562563402E1
+- expected_values:
+    5SERIES_ENG_COMPUTER_SUP_V: 14820
+  response: 612F10562563402E5

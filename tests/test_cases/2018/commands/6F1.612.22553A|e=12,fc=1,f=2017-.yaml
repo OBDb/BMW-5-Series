@@ -4,8 +4,26 @@ test_cases:
     5SERIES_ACCEL_PRIMARY_AXIS: 0
   response: 612F10562553A0000
 - expected_values:
+    5SERIES_ACCEL_PRIMARY_AXIS: 0.046
+  response: 612F10562553A002E
+- expected_values:
     5SERIES_ACCEL_PRIMARY_AXIS: 0.089
   response: 612F10562553A0059
 - expected_values:
+    5SERIES_ACCEL_PRIMARY_AXIS: 0.144
+  response: 612F10562553A0090
+- expected_values:
+    5SERIES_ACCEL_PRIMARY_AXIS: 0.906
+  response: 612F10562553A038A
+- expected_values:
     5SERIES_ACCEL_PRIMARY_AXIS: 1.118
   response: 612F10562553A045E
+- expected_values:
+    5SERIES_ACCEL_PRIMARY_AXIS: 1.9
+  response: 612F10562553A076C
+- expected_values:
+    5SERIES_ACCEL_PRIMARY_AXIS: 1.973
+  response: 612F10562553A07B5
+- expected_values:
+    5SERIES_ACCEL_PRIMARY_AXIS: -0.011
+  response: 612F10562553AFFF5

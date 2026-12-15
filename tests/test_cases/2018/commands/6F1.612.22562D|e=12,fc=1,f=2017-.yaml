@@ -7,5 +7,26 @@ test_cases:
     5SERIES_BASIC_ELECTRICAL: 55
   response: 612F10562562D0037
 - expected_values:
+    5SERIES_BASIC_ELECTRICAL: 58
+  response: 612F10562562D003A
+- expected_values:
+    5SERIES_BASIC_ELECTRICAL: 60
+  response: 612F10562562D003C
+- expected_values:
+    5SERIES_BASIC_ELECTRICAL: 62
+  response: 612F10562562D003E
+- expected_values:
+    5SERIES_BASIC_ELECTRICAL: 63
+  response: 612F10562562D003F
+- expected_values:
     5SERIES_BASIC_ELECTRICAL: 65
   response: 612F10562562D0041
+- expected_values:
+    5SERIES_BASIC_ELECTRICAL: 70
+  response: 612F10562562D0046
+- expected_values:
+    5SERIES_BASIC_ELECTRICAL: 74
+  response: 612F10562562D004A
+- expected_values:
+    5SERIES_BASIC_ELECTRICAL: 103
+  response: 612F10562562D0067

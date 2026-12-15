@@ -10,5 +10,14 @@ test_cases:
     5SERIES_VEH_LONGITUDINAL: 0.434
   response: 612F10462481102
 - expected_values:
+    5SERIES_VEH_LONGITUDINAL: 0.868
+  response: 612F10462481104
+- expected_values:
     5SERIES_VEH_LONGITUDINAL: -1.736
   response: 612F104624811F8
+- expected_values:
+    5SERIES_VEH_LONGITUDINAL: -0.434
+  response: 612F104624811FE
+- expected_values:
+    5SERIES_VEH_LONGITUDINAL: -0.217
+  response: 612F104624811FF

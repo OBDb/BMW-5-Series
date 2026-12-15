@@ -4,8 +4,17 @@ test_cases:
     5SERIES_MODEL_CALC_MAX_IAT: -273.14
   response: 612F10562551A0000
 - expected_values:
+    5SERIES_MODEL_CALC_MAX_IAT: 85.16
+  response: 612F10562551A0DFF
+- expected_values:
     5SERIES_MODEL_CALC_MAX_IAT: 85.26
   response: 612F10562551A0E00
 - expected_values:
     5SERIES_MODEL_CALC_MAX_IAT: 88.46
   response: 612F10562551A0E20
+- expected_values:
+    5SERIES_MODEL_CALC_MAX_IAT: 88.86
+  response: 612F10562551A0E24
+- expected_values:
+    5SERIES_MODEL_CALC_MAX_IAT: 89.26
+  response: 612F10562551A0E28

@@ -4,8 +4,23 @@ test_cases:
     5SERIES_FUEL_VOLUME_FLOW: 0
   response: 612F1056256560000
 - expected_values:
+    5SERIES_FUEL_VOLUME_FLOW: 0.50302
+  response: 612F10562565601A6
+- expected_values:
+    5SERIES_FUEL_VOLUME_FLOW: 0.54594
+  response: 612F10562565601CA
+- expected_values:
     5SERIES_FUEL_VOLUME_FLOW: 0.62222
   response: 612F105625656020A
 - expected_values:
+    5SERIES_FUEL_VOLUME_FLOW: 0.71282
+  response: 612F1056256560256
+- expected_values:
     5SERIES_FUEL_VOLUME_FLOW: 0.72712
   response: 612F1056256560262
+- expected_values:
+    5SERIES_FUEL_VOLUME_FLOW: 0.98221
+  response: 612F1056256560338
+- expected_values:
+    5SERIES_FUEL_VOLUME_FLOW: 1.71171
+  response: 612F105625656059C

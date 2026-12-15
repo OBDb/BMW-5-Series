@@ -4,8 +4,26 @@ test_cases:
     5SERIES_TERMINAL_V: 12.504
   response: 612F1056259A730D8
 - expected_values:
+    5SERIES_TERMINAL_V: 14.604
+  response: 612F1056259A7390C
+- expected_values:
+    5SERIES_TERMINAL_V: 14.609
+  response: 612F1056259A73911
+- expected_values:
+    5SERIES_TERMINAL_V: 14.613
+  response: 612F1056259A73915
+- expected_values:
+    5SERIES_TERMINAL_V: 14.628
+  response: 612F1056259A73924
+- expected_values:
+    5SERIES_TERMINAL_V: 14.639
+  response: 612F1056259A7392F
+- expected_values:
     5SERIES_TERMINAL_V: 14.667
   response: 612F1056259A7394B
+- expected_values:
+    5SERIES_TERMINAL_V: 14.699
+  response: 612F1056259A7396B
 - expected_values:
     5SERIES_TERMINAL_V: 14.744
   response: 612F1056259A73998

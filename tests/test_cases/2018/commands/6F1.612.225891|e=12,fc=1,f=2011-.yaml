@@ -12,3 +12,21 @@ test_cases:
 - expected_values:
     5SERIES_CLU_MOTOR_TQ_ACT: 35.5
   response: 612F1056258910047
+- expected_values:
+    5SERIES_CLU_MOTOR_TQ_ACT: 38.5
+  response: 612F105625891004D
+- expected_values:
+    5SERIES_CLU_MOTOR_TQ_ACT: 55
+  response: 612F105625891006E
+- expected_values:
+    5SERIES_CLU_MOTOR_TQ_ACT: 191
+  response: 612F105625891017E
+- expected_values:
+    5SERIES_CLU_MOTOR_TQ_ACT: -54.5
+  response: 612F105625891FF93
+- expected_values:
+    5SERIES_CLU_MOTOR_TQ_ACT: -54
+  response: 612F105625891FF94
+- expected_values:
+    5SERIES_CLU_MOTOR_TQ_ACT: -22.5
+  response: 612F105625891FFD3

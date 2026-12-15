@@ -4,11 +4,8 @@ test_cases:
     5SERIES_ACCEPTED_GEN_TQ: 0
   response: 612F1056246170000
 - expected_values:
-    5SERIES_ACCEPTED_GEN_TQ: -14.2
-  response: 612F105624617FF72
+    5SERIES_ACCEPTED_GEN_TQ: -17.6
+  response: 612F105624617FF50
 - expected_values:
-    5SERIES_ACCEPTED_GEN_TQ: -11.4
-  response: 612F105624617FF8E
-- expected_values:
-    5SERIES_ACCEPTED_GEN_TQ: -5.5
-  response: 612F105624617FFC9
+    5SERIES_ACCEPTED_GEN_TQ: -4.4
+  response: 612F105624617FFD4

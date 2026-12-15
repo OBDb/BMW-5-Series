@@ -4,8 +4,5 @@ test_cases:
     5SERIES_TGT_IGN_ANG_TQ: 0
   response: 612F1046259FD00
 - expected_values:
-    5SERIES_TGT_IGN_ANG_TQ: 25.5
-  response: 612F1046259FD22
-- expected_values:
-    5SERIES_TGT_IGN_ANG_TQ: -19.5
-  response: 612F1046259FDE6
+    5SERIES_TGT_IGN_ANG_TQ: -6.75
+  response: 612F1046259FDF7

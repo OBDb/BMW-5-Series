@@ -4,5 +4,8 @@ test_cases:
     5SERIES_TIME_CNT_END_START: 0
   response: 612F1056258000000
 - expected_values:
+    5SERIES_TIME_CNT_END_START: 24.3
+  response: 612F10562580000F3
+- expected_values:
     5SERIES_TIME_CNT_END_START: 49.6
   response: 612F10562580001F0

@@ -9,3 +9,6 @@ test_cases:
 - expected_values:
     5SERIES_AIR_DAMPER_TGT_POS: 11500
   response: 612F105624ACC2CEC
+- expected_values:
+    5SERIES_AIR_DAMPER_TGT_POS: 14300
+  response: 612F105624ACC37DC

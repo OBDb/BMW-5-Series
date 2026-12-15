@@ -7,8 +7,26 @@ test_cases:
     5SERIES_FIRING_ANG_CYL_1: 0.75
   response: 612F10462580E01
 - expected_values:
+    5SERIES_FIRING_ANG_CYL_1: 2.25
+  response: 612F10462580E03
+- expected_values:
     5SERIES_FIRING_ANG_CYL_1: 3
   response: 612F10462580E04
 - expected_values:
+    5SERIES_FIRING_ANG_CYL_1: 3.75
+  response: 612F10462580E05
+- expected_values:
     5SERIES_FIRING_ANG_CYL_1: 8.25
   response: 612F10462580E0B
+- expected_values:
+    5SERIES_FIRING_ANG_CYL_1: 21.75
+  response: 612F10462580E1D
+- expected_values:
+    5SERIES_FIRING_ANG_CYL_1: 24
+  response: 612F10462580E20
+- expected_values:
+    5SERIES_FIRING_ANG_CYL_1: 31.5
+  response: 612F10462580E2A
+- expected_values:
+    5SERIES_FIRING_ANG_CYL_1: -7.5
+  response: 612F10462580EF6

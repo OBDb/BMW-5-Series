@@ -4,8 +4,29 @@ test_cases:
     5SERIES_INT_CAM_ADJUSTER_1: 0
   response: 612F1056257FB0000
 - expected_values:
+    5SERIES_INT_CAM_ADJUSTER_1: 37.38098
+  response: 612F1056257FB2FD9
+- expected_values:
     5SERIES_INT_CAM_ADJUSTER_1: 37.71973
   response: 612F1056257FB3048
 - expected_values:
+    5SERIES_INT_CAM_ADJUSTER_1: 37.79907
+  response: 612F1056257FB3062
+- expected_values:
+    5SERIES_INT_CAM_ADJUSTER_1: 38.00964
+  response: 612F1056257FB30A7
+- expected_values:
     5SERIES_INT_CAM_ADJUSTER_1: 38.29346
   response: 612F1056257FB3104
+- expected_values:
+    5SERIES_INT_CAM_ADJUSTER_1: 38.30261
+  response: 612F1056257FB3107
+- expected_values:
+    5SERIES_INT_CAM_ADJUSTER_1: 38.65967
+  response: 612F1056257FB317C
+- expected_values:
+    5SERIES_INT_CAM_ADJUSTER_1: 39.89868
+  response: 612F1056257FB3312
+- expected_values:
+    5SERIES_INT_CAM_ADJUSTER_1: 40.62195
+  response: 612F1056257FB33FF

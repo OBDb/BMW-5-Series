@@ -10,5 +10,23 @@ test_cases:
     5SERIES_RAW_ELEC_WASTEGATE: -1.73828
   response: 612F105624654F90C
 - expected_values:
+    5SERIES_RAW_ELEC_WASTEGATE: -1.65723
+  response: 612F105624654F95F
+- expected_values:
+    5SERIES_RAW_ELEC_WASTEGATE: -1.5918
+  response: 612F105624654F9A2
+- expected_values:
+    5SERIES_RAW_ELEC_WASTEGATE: -1.53223
+  response: 612F105624654F9DF
+- expected_values:
     5SERIES_RAW_ELEC_WASTEGATE: -1.51758
   response: 612F105624654F9EE
+- expected_values:
+    5SERIES_RAW_ELEC_WASTEGATE: -1.48828
+  response: 612F105624654FA0C
+- expected_values:
+    5SERIES_RAW_ELEC_WASTEGATE: -1.45898
+  response: 612F105624654FA2A
+- expected_values:
+    5SERIES_RAW_ELEC_WASTEGATE: -1.38574
+  response: 612F105624654FA75

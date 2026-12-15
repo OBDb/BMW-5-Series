@@ -15,3 +15,12 @@ test_cases:
 - expected_values:
     5SERIES_CTRL_UNIT_T: 46.5
   response: 612F1046258217E
+- expected_values:
+    5SERIES_CTRL_UNIT_T: 48.75
+  response: 612F10462582181
+- expected_values:
+    5SERIES_CTRL_UNIT_T: 50.25
+  response: 612F10462582183
+- expected_values:
+    5SERIES_CTRL_UNIT_T: 51
+  response: 612F10462582184

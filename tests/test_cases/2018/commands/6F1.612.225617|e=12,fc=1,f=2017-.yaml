@@ -6,3 +6,6 @@ test_cases:
 - expected_values:
     5SERIES_T_DIFF_RESPECTIVE_OFF: -1.75
   response: 612F105625617FF51
+- expected_values:
+    5SERIES_T_DIFF_RESPECTIVE_OFF: -1.6
+  response: 612F105625617FF60

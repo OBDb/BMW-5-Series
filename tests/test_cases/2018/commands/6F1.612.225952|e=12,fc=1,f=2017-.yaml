@@ -6,3 +6,6 @@ test_cases:
 - expected_values:
     5SERIES_ACT_T: 38
   response: 612F1046259525D
+- expected_values:
+    5SERIES_ACT_T: 43
+  response: 612F10462595262

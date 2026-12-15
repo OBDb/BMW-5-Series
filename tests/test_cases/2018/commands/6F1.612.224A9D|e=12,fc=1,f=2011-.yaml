@@ -4,5 +4,8 @@ test_cases:
     5SERIES_MULTIPLICATIVE: 0
   response: 612F105624A9D0000
 - expected_values:
+    5SERIES_MULTIPLICATIVE: 1.04935
+  response: 612F105624A9D8650
+- expected_values:
     5SERIES_MULTIPLICATIVE: 1.09626
   response: 612F105624A9D8C51

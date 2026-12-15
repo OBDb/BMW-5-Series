@@ -3,3 +3,9 @@ test_cases:
 - expected_values:
     5SERIES_AAT_12: 5
   response: 612F1046255125A
+- expected_values:
+    5SERIES_AAT_12: 5.5
+  response: 612F1046255125B
+- expected_values:
+    5SERIES_AAT_12: 6
+  response: 612F1046255125C

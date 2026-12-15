@@ -1,8 +1,26 @@
 command_id: 6F1.612.22578C|e=12,fc=1,f=2017-
 test_cases:
 - expected_values:
+    5SERIES_RAW_T_IAT_SENS_3: 42.76
+  response: 612F10562578C0C57
+- expected_values:
+    5SERIES_RAW_T_IAT_SENS_3: 45.06
+  response: 612F10562578C0C6E
+- expected_values:
+    5SERIES_RAW_T_IAT_SENS_3: 58.26
+  response: 612F10562578C0CF2
+- expected_values:
     5SERIES_RAW_T_IAT_SENS_3: 58.76
   response: 612F10562578C0CF7
+- expected_values:
+    5SERIES_RAW_T_IAT_SENS_3: 59.26
+  response: 612F10562578C0CFC
+- expected_values:
+    5SERIES_RAW_T_IAT_SENS_3: 69.56
+  response: 612F10562578C0D63
+- expected_values:
+    5SERIES_RAW_T_IAT_SENS_3: 74.26
+  response: 612F10562578C0D92
 - expected_values:
     5SERIES_RAW_T_IAT_SENS_3: 77.56
   response: 612F10562578C0DB3

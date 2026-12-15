@@ -7,6 +7,12 @@ test_cases:
     5SERIES_TGT_V_VVT_POS: 0.3
   response: 612F1056258F60180
 - expected_values:
+    5SERIES_TGT_V_VVT_POS: 0.6
+  response: 612F1056258F60300
+- expected_values:
+    5SERIES_TGT_V_VVT_POS: 0.7
+  response: 612F1056258F60380
+- expected_values:
     5SERIES_TGT_V_VVT_POS: 0.8
   response: 612F1056258F60400
 - expected_values:

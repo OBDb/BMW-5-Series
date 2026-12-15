@@ -7,6 +7,12 @@ test_cases:
     5SERIES_V_BEHIND_VVT_MOTOR: 12.4
   response: 612F1046258CD7C
 - expected_values:
+    5SERIES_V_BEHIND_VVT_MOTOR: 14.3
+  response: 612F1046258CD8F
+- expected_values:
+    5SERIES_V_BEHIND_VVT_MOTOR: 14.5
+  response: 612F1046258CD91
+- expected_values:
     5SERIES_V_BEHIND_VVT_MOTOR: 14.6
   response: 612F1046258CD92
 - expected_values:

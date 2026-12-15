@@ -9,3 +9,9 @@ test_cases:
 - expected_values:
     5SERIES_AAT_20_DEGREES_29: 52.65045
   response: 612F105624AFC86C9
+- expected_values:
+    5SERIES_AAT_20_DEGREES_29: 52.65503
+  response: 612F105624AFC86CC
+- expected_values:
+    5SERIES_AAT_20_DEGREES_29: 52.65656
+  response: 612F105624AFC86CD

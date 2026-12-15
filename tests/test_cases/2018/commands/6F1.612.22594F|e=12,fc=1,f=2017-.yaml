@@ -4,11 +4,26 @@ test_cases:
     5SERIES_ACT_SPD_12: 0
   response: 612F10462594F00
 - expected_values:
+    5SERIES_ACT_SPD_12: 600
+  response: 612F10462594F1E
+- expected_values:
     5SERIES_ACT_SPD_12: 640
   response: 612F10462594F20
+- expected_values:
+    5SERIES_ACT_SPD_12: 680
+  response: 612F10462594F22
 - expected_values:
     5SERIES_ACT_SPD_12: 780
   response: 612F10462594F27
 - expected_values:
+    5SERIES_ACT_SPD_12: 880
+  response: 612F10462594F2C
+- expected_values:
+    5SERIES_ACT_SPD_12: 1080
+  response: 612F10462594F36
+- expected_values:
     5SERIES_ACT_SPD_12: 1520
   response: 612F10462594F4C
+- expected_values:
+    5SERIES_ACT_SPD_12: 1620
+  response: 612F10462594F51

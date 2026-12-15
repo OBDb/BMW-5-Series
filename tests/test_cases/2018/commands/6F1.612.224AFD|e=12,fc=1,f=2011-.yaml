@@ -4,5 +4,11 @@ test_cases:
     5SERIES_AAT_30_DEGREES_39: 0
   response: 612F105624AFD0000
 - expected_values:
+    5SERIES_AAT_30_DEGREES_39: 35.83374
+  response: 612F105624AFD5BBC
+- expected_values:
+    5SERIES_AAT_30_DEGREES_39: 35.83527
+  response: 612F105624AFD5BBD
+- expected_values:
     5SERIES_AAT_30_DEGREES_39: 35.83984
   response: 612F105624AFD5BC0

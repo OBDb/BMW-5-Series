@@ -6,3 +6,6 @@ test_cases:
 - expected_values:
     5SERIES_ENG_T_FIRST_START: 96.76
   response: 612F1056255150E73
+- expected_values:
+    5SERIES_ENG_T_FIRST_START: 98.76
+  response: 612F1056255150E87

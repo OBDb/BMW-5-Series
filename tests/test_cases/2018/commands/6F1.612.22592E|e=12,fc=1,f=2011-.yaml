@@ -4,5 +4,8 @@ test_cases:
     5SERIES_ENG_STOP_POS: 90
   response: 612F10562592E1000
 - expected_values:
+    5SERIES_ENG_STOP_POS: 180
+  response: 612F10562592E2000
+- expected_values:
     5SERIES_ENG_STOP_POS: 540
   response: 612F10562592E6000

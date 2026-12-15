@@ -10,8 +10,20 @@ test_cases:
     5SERIES_INTERNAL_RES_ENERGY: 3.262
   response: 612F1056259AE065F
 - expected_values:
+    5SERIES_INTERNAL_RES_ENERGY: 3.3
+  response: 612F1056259AE0672
+- expected_values:
     5SERIES_INTERNAL_RES_ENERGY: 3.31
   response: 612F1056259AE0677
 - expected_values:
     5SERIES_INTERNAL_RES_ENERGY: 3.32
   response: 612F1056259AE067C
+- expected_values:
+    5SERIES_INTERNAL_RES_ENERGY: 3.34
+  response: 612F1056259AE0686
+- expected_values:
+    5SERIES_INTERNAL_RES_ENERGY: 3.35
+  response: 612F1056259AE068B
+- expected_values:
+    5SERIES_INTERNAL_RES_ENERGY: 3.36
+  response: 612F1056259AE0690

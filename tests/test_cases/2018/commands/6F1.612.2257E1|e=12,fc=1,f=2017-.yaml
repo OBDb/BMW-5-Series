@@ -4,8 +4,26 @@ test_cases:
     5SERIES_REL_FUEL_MASS: 0
   response: 612F1056257E10000
 - expected_values:
+    5SERIES_REL_FUEL_MASS: 3.42188
+  response: 612F1056257E10049
+- expected_values:
+    5SERIES_REL_FUEL_MASS: 18.32812
+  response: 612F1056257E10187
+- expected_values:
+    5SERIES_REL_FUEL_MASS: 19.40625
+  response: 612F1056257E1019E
+- expected_values:
     5SERIES_REL_FUEL_MASS: 20.20312
   response: 612F1056257E101AF
 - expected_values:
+    5SERIES_REL_FUEL_MASS: 20.39062
+  response: 612F1056257E101B3
+- expected_values:
     5SERIES_REL_FUEL_MASS: 28.125
   response: 612F1056257E10258
+- expected_values:
+    5SERIES_REL_FUEL_MASS: 28.21875
+  response: 612F1056257E1025A
+- expected_values:
+    5SERIES_REL_FUEL_MASS: 58.73438
+  response: 612F1056257E104E5

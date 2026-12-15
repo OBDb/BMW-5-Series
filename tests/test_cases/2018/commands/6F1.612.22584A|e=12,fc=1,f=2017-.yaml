@@ -12,3 +12,9 @@ test_cases:
 - expected_values:
     5SERIES_CURRENT_STAT_ELEC: 19750
   response: 612F10562584A4D26
+- expected_values:
+    5SERIES_CURRENT_STAT_ELEC: 19810
+  response: 612F10562584A4D62
+- expected_values:
+    5SERIES_CURRENT_STAT_ELEC: 19846
+  response: 612F10562584A4D86

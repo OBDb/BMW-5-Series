@@ -4,6 +4,9 @@ test_cases:
     5SERIES_SHUTDOWN_TIME: 33
   response: 612F1056258230021
 - expected_values:
+    5SERIES_SHUTDOWN_TIME: 893
+  response: 612F105625823037D
+- expected_values:
     5SERIES_SHUTDOWN_TIME: 1583
   response: 612F105625823062F
 - expected_values:

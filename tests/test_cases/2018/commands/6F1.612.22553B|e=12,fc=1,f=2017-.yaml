@@ -4,11 +4,26 @@ test_cases:
     5SERIES_TGT_WHL_TQ_ACCEL: 0
   response: 612F10562553B0000
 - expected_values:
+    5SERIES_TGT_WHL_TQ_ACCEL: 294
+  response: 612F10562553B0126
+- expected_values:
+    5SERIES_TGT_WHL_TQ_ACCEL: 359
+  response: 612F10562553B0167
+- expected_values:
     5SERIES_TGT_WHL_TQ_ACCEL: 595
   response: 612F10562553B0253
 - expected_values:
+    5SERIES_TGT_WHL_TQ_ACCEL: -367
+  response: 612F10562553BFE91
+- expected_values:
     5SERIES_TGT_WHL_TQ_ACCEL: -306
   response: 612F10562553BFECE
+- expected_values:
+    5SERIES_TGT_WHL_TQ_ACCEL: -283
+  response: 612F10562553BFEE5
+- expected_values:
+    5SERIES_TGT_WHL_TQ_ACCEL: -220
+  response: 612F10562553BFF24
 - expected_values:
     5SERIES_TGT_WHL_TQ_ACCEL: -31
   response: 612F10562553BFFE1

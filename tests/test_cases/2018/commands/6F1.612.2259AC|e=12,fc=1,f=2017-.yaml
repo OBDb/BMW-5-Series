@@ -1,6 +1,9 @@
 command_id: 6F1.612.2259AC|e=12,fc=1,f=2017-
 test_cases:
 - expected_values:
+    5SERIES_BASIC_ELECTRICAL_SYSTEM_ENERGY: 85
+  response: 612F1046259ACD3
+- expected_values:
     5SERIES_BASIC_ELECTRICAL_SYSTEM_ENERGY: 86
   response: 612F1046259ACD4
 - expected_values:

@@ -1,20 +1,8 @@
 command_id: 6F1.612.22581E|e=12,fc=1,f=2011-
 test_cases:
 - expected_values:
-    5SERIES_IAT_LINEAR_CONVERTED: 35.25
-  response: 612F10462581E6F
-- expected_values:
-    5SERIES_IAT_LINEAR_CONVERTED: 36
-  response: 612F10462581E70
-- expected_values:
-    5SERIES_IAT_LINEAR_CONVERTED: 45.75
-  response: 612F10462581E7D
-- expected_values:
-    5SERIES_IAT_LINEAR_CONVERTED: 51
-  response: 612F10462581E84
-- expected_values:
-    5SERIES_IAT_LINEAR_CONVERTED: 53.25
-  response: 612F10462581E87
+    5SERIES_IAT_LINEAR_CONVERTED: 26.25
+  response: 612F10462581E63
 - expected_values:
     5SERIES_IAT_LINEAR_CONVERTED: 54
   response: 612F10462581E88

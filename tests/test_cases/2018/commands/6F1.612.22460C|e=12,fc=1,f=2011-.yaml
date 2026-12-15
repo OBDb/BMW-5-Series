@@ -4,6 +4,12 @@ test_cases:
     5SERIES_BAT_V_RECORDED: 12.42284
   response: 612F10562460C0211
 - expected_values:
+    5SERIES_BAT_V_RECORDED: 14.60682
+  response: 612F10562460C026E
+- expected_values:
+    5SERIES_BAT_V_RECORDED: 14.65379
+  response: 612F10562460C0270
+- expected_values:
     5SERIES_BAT_V_RECORDED: 14.67727
   response: 612F10562460C0271
 - expected_values:
@@ -12,3 +18,6 @@ test_cases:
 - expected_values:
     5SERIES_BAT_V_RECORDED: 14.74772
   response: 612F10562460C0274
+- expected_values:
+    5SERIES_BAT_V_RECORDED: 14.86514
+  response: 612F10562460C0279
