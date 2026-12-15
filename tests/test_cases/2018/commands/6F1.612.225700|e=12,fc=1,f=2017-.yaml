@@ -1,0 +1,14 @@
+command_id: 6F1.612.225700|e=12,fc=1,f=2017-
+test_cases:
+- expected_values:
+    5SERIES_DES_TRANS_INPUT_TQ: 0
+  response: 612F1056257000000
+- expected_values:
+    5SERIES_DES_TRANS_INPUT_TQ: 33.8
+  response: 612F1056257000152
+- expected_values:
+    5SERIES_DES_TRANS_INPUT_TQ: 146
+  response: 612F10562570005B4
+- expected_values:
+    5SERIES_DES_TRANS_INPUT_TQ: -52.2
+  response: 612F105625700FDF6

@@ -1,0 +1,11 @@
+command_id: 6F1.612.224A77|e=12,fc=1,f=2011-
+test_cases:
+- expected_values:
+    5SERIES_OUTPUT_DUTY_TANK: 0
+  response: 612F105624A770000
+- expected_values:
+    5SERIES_OUTPUT_DUTY_TANK: 53.45306
+  response: 612F105624A7788D7
+- expected_values:
+    5SERIES_OUTPUT_DUTY_TANK: 68.60504
+  response: 612F105624A77AFA1

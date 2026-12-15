@@ -1,0 +1,14 @@
+command_id: 6F1.612.2257B5|e=12,fc=1,f=2011-
+test_cases:
+- expected_values:
+    5SERIES_GEN_SPD: 0
+  response: 612F1056257B50000
+- expected_values:
+    5SERIES_GEN_SPD: 916
+  response: 612F1056257B50394
+- expected_values:
+    5SERIES_GEN_SPD: 2596
+  response: 612F1056257B50A24
+- expected_values:
+    5SERIES_GEN_SPD: 7732
+  response: 612F1056257B51E34

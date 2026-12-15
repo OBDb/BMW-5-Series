@@ -1,0 +1,14 @@
+command_id: 6F1.612.22592A|e=12,fc=1,f=2011-
+test_cases:
+- expected_values:
+    5SERIES_RPM_HIRES: 0
+  response: 612F10562592A0000
+- expected_values:
+    5SERIES_RPM_HIRES: 696.5
+  response: 612F10562592A0571
+- expected_values:
+    5SERIES_RPM_HIRES: 1270
+  response: 612F10562592A09EC
+- expected_values:
+    5SERIES_RPM_HIRES: 1586.5
+  response: 612F10562592A0C65

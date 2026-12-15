@@ -1,0 +1,11 @@
+command_id: 6F1.612.2258FB|e=12,fc=1,f=2011-
+test_cases:
+- expected_values:
+    5SERIES_DELTA_PROBE_OFFSET: 0
+  response: 612F1056258FB0000
+- expected_values:
+    5SERIES_DELTA_PROBE_OFFSET: -0.00696
+  response: 612F1056258FBFF1C
+- expected_values:
+    5SERIES_DELTA_PROBE_OFFSET: -0.00693
+  response: 612F1056258FBFF1D

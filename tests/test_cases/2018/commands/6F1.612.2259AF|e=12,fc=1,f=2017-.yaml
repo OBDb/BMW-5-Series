@@ -1,0 +1,11 @@
+command_id: 6F1.612.2259AF|e=12,fc=1,f=2017-
+test_cases:
+- expected_values:
+    5SERIES_QUALITY_INTERNAL_RES: 0.076
+  response: 612F1046259AF26
+- expected_values:
+    5SERIES_QUALITY_INTERNAL_RES: 0.078
+  response: 612F1046259AF27
+- expected_values:
+    5SERIES_QUALITY_INTERNAL_RES: 0.104
+  response: 612F1046259AF34
