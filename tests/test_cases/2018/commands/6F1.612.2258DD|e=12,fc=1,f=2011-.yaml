@@ -7,8 +7,26 @@ test_cases:
     5SERIES_BOOST_P_RAW: 101.17969
   response: 612F1056258DD3297
 - expected_values:
+    5SERIES_BOOST_P_RAW: 101.42969
+  response: 612F1056258DD32B7
+- expected_values:
     5SERIES_BOOST_P_RAW: 101.44531
   response: 612F1056258DD32B9
 - expected_values:
+    5SERIES_BOOST_P_RAW: 101.57031
+  response: 612F1056258DD32C9
+- expected_values:
     5SERIES_BOOST_P_RAW: 102.10156
   response: 612F1056258DD330D
+- expected_values:
+    5SERIES_BOOST_P_RAW: 102.25781
+  response: 612F1056258DD3321
+- expected_values:
+    5SERIES_BOOST_P_RAW: 103.34375
+  response: 612F1056258DD33AC
+- expected_values:
+    5SERIES_BOOST_P_RAW: 104.19531
+  response: 612F1056258DD3419
+- expected_values:
+    5SERIES_BOOST_P_RAW: 106.08594
+  response: 612F1056258DD350B

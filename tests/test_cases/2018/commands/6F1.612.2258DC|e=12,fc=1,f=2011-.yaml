@@ -7,5 +7,8 @@ test_cases:
     5SERIES_INTERVAL_CNT: 1343
   response: 612F1056258DC053F
 - expected_values:
+    5SERIES_INTERVAL_CNT: 2399
+  response: 612F1056258DC095F
+- expected_values:
     5SERIES_INTERVAL_CNT: 3513
   response: 612F1056258DC0DB9

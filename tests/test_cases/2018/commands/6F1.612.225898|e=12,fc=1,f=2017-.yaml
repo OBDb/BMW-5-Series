@@ -4,14 +4,8 @@ test_cases:
     5SERIES_MACHINE_TGT_V: 0
   response: 612F1056258980000
 - expected_values:
-    5SERIES_MACHINE_TGT_V: 10.6
-  response: 612F1056258982968
-- expected_values:
-    5SERIES_MACHINE_TGT_V: 14.926
-  response: 612F1056258983A4E
-- expected_values:
-    5SERIES_MACHINE_TGT_V: 15.05
-  response: 612F1056258983ACA
-- expected_values:
     5SERIES_MACHINE_TGT_V: 15.07
   response: 612F1056258983ADE
+- expected_values:
+    5SERIES_MACHINE_TGT_V: 15.105
+  response: 612F1056258983B01

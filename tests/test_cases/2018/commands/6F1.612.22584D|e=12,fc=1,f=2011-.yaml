@@ -7,5 +7,14 @@ test_cases:
     5SERIES_MASS_FLOW_TANK: 0.37109
   response: 612F10562584D03B6
 - expected_values:
+    5SERIES_MASS_FLOW_TANK: 0.37812
+  response: 612F10562584D03C8
+- expected_values:
+    5SERIES_MASS_FLOW_TANK: 0.76211
+  response: 612F10562584D079F
+- expected_values:
+    5SERIES_MASS_FLOW_TANK: 0.97734
+  response: 612F10562584D09C6
+- expected_values:
     5SERIES_MASS_FLOW_TANK: 1.11719
   response: 612F10562584D0B2C

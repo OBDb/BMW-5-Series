@@ -4,6 +4,24 @@ test_cases:
     5SERIES_INT_CAM_TIM_TGT_ANG: 0
   response: 612F1056245050000
 - expected_values:
+    5SERIES_INT_CAM_TIM_TGT_ANG: -62.10938
+  response: 612F105624505E0F2
+- expected_values:
+    5SERIES_INT_CAM_TIM_TGT_ANG: -60.10938
+  response: 612F105624505E1F2
+- expected_values:
+    5SERIES_INT_CAM_TIM_TGT_ANG: -49.50781
+  response: 612F105624505E73F
+- expected_values:
+    5SERIES_INT_CAM_TIM_TGT_ANG: -35.21094
+  response: 612F105624505EE65
+- expected_values:
+    5SERIES_INT_CAM_TIM_TGT_ANG: -34.50781
+  response: 612F105624505EEBF
+- expected_values:
+    5SERIES_INT_CAM_TIM_TGT_ANG: -34.40625
+  response: 612F105624505EECC
+- expected_values:
     5SERIES_INT_CAM_TIM_TGT_ANG: -33.50781
   response: 612F105624505EF3F
 - expected_values:

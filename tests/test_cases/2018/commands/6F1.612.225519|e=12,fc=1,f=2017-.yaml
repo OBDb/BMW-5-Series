@@ -6,3 +6,6 @@ test_cases:
 - expected_values:
     5SERIES_MAX_RAW_IAT: 54.26
   response: 612F1056255190CCA
+- expected_values:
+    5SERIES_MAX_RAW_IAT: 56.66
+  response: 612F1056255190CE2

@@ -4,8 +4,29 @@ test_cases:
     5SERIES_TGT_RAIL_P_CTRL_56C1: 0
   response: 612F1056256C10000
 - expected_values:
+    5SERIES_TGT_RAIL_P_CTRL_56C1: 129.28
+  response: 612F1056256C11940
+- expected_values:
+    5SERIES_TGT_RAIL_P_CTRL_56C1: 136.04
+  response: 612F1056256C11A92
+- expected_values:
+    5SERIES_TGT_RAIL_P_CTRL_56C1: 136.74
+  response: 612F1056256C11AB5
+- expected_values:
     5SERIES_TGT_RAIL_P_CTRL_56C1: 140.04
   response: 612F1056256C11B5A
 - expected_values:
+    5SERIES_TGT_RAIL_P_CTRL_56C1: 142.88
+  response: 612F1056256C11BE8
+- expected_values:
+    5SERIES_TGT_RAIL_P_CTRL_56C1: 143.74
+  response: 612F1056256C11C13
+- expected_values:
+    5SERIES_TGT_RAIL_P_CTRL_56C1: 149.72
+  response: 612F1056256C11D3E
+- expected_values:
     5SERIES_TGT_RAIL_P_CTRL_56C1: 156.3
   response: 612F1056256C11E87
+- expected_values:
+    5SERIES_TGT_RAIL_P_CTRL_56C1: 177.02
+  response: 612F1056256C12293

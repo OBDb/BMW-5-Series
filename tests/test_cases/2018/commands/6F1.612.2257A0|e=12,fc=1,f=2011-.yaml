@@ -4,8 +4,29 @@ test_cases:
     5SERIES_REFERENCE_TQ_MIS: 0
   response: 612F1056257A00000
 - expected_values:
+    5SERIES_REFERENCE_TQ_MIS: 0.00916
+  response: 612F1056257A00006
+- expected_values:
+    5SERIES_REFERENCE_TQ_MIS: 5.61218
+  response: 612F1056257A00E5E
+- expected_values:
+    5SERIES_REFERENCE_TQ_MIS: 5.87006
+  response: 612F1056257A00F07
+- expected_values:
     5SERIES_REFERENCE_TQ_MIS: 6.98853
   response: 612F1056257A011E4
 - expected_values:
     5SERIES_REFERENCE_TQ_MIS: 8.53271
   response: 612F1056257A015D8
+- expected_values:
+    5SERIES_REFERENCE_TQ_MIS: 10.66132
+  response: 612F1056257A01B4B
+- expected_values:
+    5SERIES_REFERENCE_TQ_MIS: 11.8103
+  response: 612F1056257A01E3C
+- expected_values:
+    5SERIES_REFERENCE_TQ_MIS: 15.30457
+  response: 612F1056257A0272E
+- expected_values:
+    5SERIES_REFERENCE_TQ_MIS: 23.30322
+  response: 612F1056257A03BA8

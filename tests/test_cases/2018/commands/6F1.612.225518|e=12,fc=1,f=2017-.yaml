@@ -4,11 +4,29 @@ test_cases:
     5SERIES_MIN_RAW_IAT: -273.14
   response: 612F1056255180000
 - expected_values:
+    5SERIES_MIN_RAW_IAT: 26.86
+  response: 612F1056255180BB8
+- expected_values:
+    5SERIES_MIN_RAW_IAT: 28.46
+  response: 612F1056255180BC8
+- expected_values:
+    5SERIES_MIN_RAW_IAT: 29.96
+  response: 612F1056255180BD7
+- expected_values:
     5SERIES_MIN_RAW_IAT: 31.96
   response: 612F1056255180BEB
+- expected_values:
+    5SERIES_MIN_RAW_IAT: 33.36
+  response: 612F1056255180BF9
 - expected_values:
     5SERIES_MIN_RAW_IAT: 35.16
   response: 612F1056255180C0B
 - expected_values:
+    5SERIES_MIN_RAW_IAT: 42.86
+  response: 612F1056255180C58
+- expected_values:
     5SERIES_MIN_RAW_IAT: 45.86
   response: 612F1056255180C76
+- expected_values:
+    5SERIES_MIN_RAW_IAT: 47.26
+  response: 612F1056255180C84

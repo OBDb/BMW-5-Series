@@ -4,11 +4,29 @@ test_cases:
     5SERIES_ROAD_LONGITUDINAL: -1.6
   response: 612F10562480D04E0
 - expected_values:
+    5SERIES_ROAD_LONGITUDINAL: -0.75
+  response: 612F10562480D04F1
+- expected_values:
     5SERIES_ROAD_LONGITUDINAL: -0.35
   response: 612F10562480D04F9
 - expected_values:
     5SERIES_ROAD_LONGITUDINAL: -0.3
   response: 612F10562480D04FA
 - expected_values:
+    5SERIES_ROAD_LONGITUDINAL: -0.15
+  response: 612F10562480D04FD
+- expected_values:
+    5SERIES_ROAD_LONGITUDINAL: -0.1
+  response: 612F10562480D04FE
+- expected_values:
+    5SERIES_ROAD_LONGITUDINAL: 0
+  response: 612F10562480D0500
+- expected_values:
     5SERIES_ROAD_LONGITUDINAL: 0.25
   response: 612F10562480D0505
+- expected_values:
+    5SERIES_ROAD_LONGITUDINAL: 1.2
+  response: 612F10562480D0518
+- expected_values:
+    5SERIES_ROAD_LONGITUDINAL: 1.55
+  response: 612F10562480D051F

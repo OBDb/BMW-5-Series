@@ -4,8 +4,26 @@ test_cases:
     5SERIES_TGT_SPD_ELEC_FAN: 0
   response: 612F1056257AE0000
 - expected_values:
+    5SERIES_TGT_SPD_ELEC_FAN: 2.34375
+  response: 612F1056257AE0600
+- expected_values:
+    5SERIES_TGT_SPD_ELEC_FAN: 2.73438
+  response: 612F1056257AE0700
+- expected_values:
     5SERIES_TGT_SPD_ELEC_FAN: 5.07812
   response: 612F1056257AE0D00
+- expected_values:
+    5SERIES_TGT_SPD_ELEC_FAN: 8.98438
+  response: 612F1056257AE1700
+- expected_values:
+    5SERIES_TGT_SPD_ELEC_FAN: 16.01562
+  response: 612F1056257AE2900
+- expected_values:
+    5SERIES_TGT_SPD_ELEC_FAN: 22.65625
+  response: 612F1056257AE3A00
+- expected_values:
+    5SERIES_TGT_SPD_ELEC_FAN: 39.0625
+  response: 612F1056257AE6400
 - expected_values:
     5SERIES_TGT_SPD_ELEC_FAN: 64.84375
   response: 612F1056257AEA600

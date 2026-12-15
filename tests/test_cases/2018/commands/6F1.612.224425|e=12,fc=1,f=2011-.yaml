@@ -12,3 +12,15 @@ test_cases:
 - expected_values:
     5SERIES_OIL_SUMP_T: 80
   response: 612F1056244250320
+- expected_values:
+    5SERIES_OIL_SUMP_T: 85
+  response: 612F1056244250352
+- expected_values:
+    5SERIES_OIL_SUMP_T: 86
+  response: 612F105624425035C
+- expected_values:
+    5SERIES_OIL_SUMP_T: 87
+  response: 612F1056244250366
+- expected_values:
+    5SERIES_OIL_SUMP_T: 88
+  response: 612F1056244250370

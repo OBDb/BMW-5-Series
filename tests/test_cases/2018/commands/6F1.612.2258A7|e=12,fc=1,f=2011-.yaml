@@ -4,6 +4,9 @@ test_cases:
     5SERIES_SHUTDOWN_TIME_REL: 7
   response: 612F1056258A70007
 - expected_values:
+    5SERIES_SHUTDOWN_TIME_REL: 14
+  response: 612F1056258A7000E
+- expected_values:
     5SERIES_SHUTDOWN_TIME_REL: 26
   response: 612F1056258A7001A
 - expected_values:

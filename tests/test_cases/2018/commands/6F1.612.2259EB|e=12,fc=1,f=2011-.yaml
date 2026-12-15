@@ -4,8 +4,26 @@ test_cases:
     5SERIES_VSS_FRONT_OR_REAR: 0
   response: 612F1056259EB0000
 - expected_values:
+    5SERIES_VSS_FRONT_OR_REAR: 5.9375
+  response: 612F1056259EB02F8
+- expected_values:
+    5SERIES_VSS_FRONT_OR_REAR: 8.125
+  response: 612F1056259EB0410
+- expected_values:
     5SERIES_VSS_FRONT_OR_REAR: 9.15625
   response: 612F1056259EB0494
 - expected_values:
     5SERIES_VSS_FRONT_OR_REAR: 25.9375
   response: 612F1056259EB0CF8
+- expected_values:
+    5SERIES_VSS_FRONT_OR_REAR: 31.9375
+  response: 612F1056259EB0FF8
+- expected_values:
+    5SERIES_VSS_FRONT_OR_REAR: 37.03125
+  response: 612F1056259EB1284
+- expected_values:
+    5SERIES_VSS_FRONT_OR_REAR: 45.40625
+  response: 612F1056259EB16B4
+- expected_values:
+    5SERIES_VSS_FRONT_OR_REAR: 46.8125
+  response: 612F1056259EB1768

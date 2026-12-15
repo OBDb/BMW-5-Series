@@ -4,8 +4,29 @@ test_cases:
     5SERIES_LINEAR_ACCEL: 0.228
   response: 612F10562553200E4
 - expected_values:
+    5SERIES_LINEAR_ACCEL: 0.234
+  response: 612F10562553200EA
+- expected_values:
     5SERIES_LINEAR_ACCEL: 0.292
   response: 612F1056255320124
+- expected_values:
+    5SERIES_LINEAR_ACCEL: 1.054
+  response: 612F105625532041E
+- expected_values:
+    5SERIES_LINEAR_ACCEL: 2.664
+  response: 612F1056255320A68
+- expected_values:
+    5SERIES_LINEAR_ACCEL: -0.862
+  response: 612F105625532FCA2
+- expected_values:
+    5SERIES_LINEAR_ACCEL: -0.588
+  response: 612F105625532FDB4
+- expected_values:
+    5SERIES_LINEAR_ACCEL: -0.428
+  response: 612F105625532FE54
+- expected_values:
+    5SERIES_LINEAR_ACCEL: -0.254
+  response: 612F105625532FF02
 - expected_values:
     5SERIES_LINEAR_ACCEL: -0.112
   response: 612F105625532FF90

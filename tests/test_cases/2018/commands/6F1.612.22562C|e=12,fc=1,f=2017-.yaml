@@ -4,8 +4,14 @@ test_cases:
     5SERIES_BASIC_ELECTRICAL_V: 0
   response: 612F10562562C0000
 - expected_values:
+    5SERIES_BASIC_ELECTRICAL_V: 14.7
+  response: 612F10562562C396C
+- expected_values:
     5SERIES_BASIC_ELECTRICAL_V: 14.8
   response: 612F10562562C39D0
 - expected_values:
     5SERIES_BASIC_ELECTRICAL_V: 14.9
   response: 612F10562562C3A34
+- expected_values:
+    5SERIES_BASIC_ELECTRICAL_V: 15
+  response: 612F10562562C3A98

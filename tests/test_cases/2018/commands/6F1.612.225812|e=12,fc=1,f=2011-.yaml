@@ -4,8 +4,29 @@ test_cases:
     5SERIES_AIR_MASS_METER_FLOW: 3.9
   response: 612F1056258120027
 - expected_values:
+    5SERIES_AIR_MASS_METER_FLOW: 9.4
+  response: 612F105625812005E
+- expected_values:
     5SERIES_AIR_MASS_METER_FLOW: 14.1
   response: 612F105625812008D
 - expected_values:
+    5SERIES_AIR_MASS_METER_FLOW: 15.5
+  response: 612F105625812009B
+- expected_values:
     5SERIES_AIR_MASS_METER_FLOW: 15.8
   response: 612F105625812009E
+- expected_values:
+    5SERIES_AIR_MASS_METER_FLOW: 16.4
+  response: 612F10562581200A4
+- expected_values:
+    5SERIES_AIR_MASS_METER_FLOW: 17.3
+  response: 612F10562581200AD
+- expected_values:
+    5SERIES_AIR_MASS_METER_FLOW: 20.4
+  response: 612F10562581200CC
+- expected_values:
+    5SERIES_AIR_MASS_METER_FLOW: 31.2
+  response: 612F1056258120138
+- expected_values:
+    5SERIES_AIR_MASS_METER_FLOW: 86.4
+  response: 612F1056258120360

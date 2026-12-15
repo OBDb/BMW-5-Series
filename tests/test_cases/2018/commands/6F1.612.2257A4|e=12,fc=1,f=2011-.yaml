@@ -10,3 +10,8 @@ test_cases:
   response: |-
     612F110076257A40000
     612F12181C3FFFFFFFF
+- expected_values:
+    5SERIES_TOT_NUM_STARTS_LAST: 33221
+  response: |-
+    612F110076257A40000
+    612F12181C5FFFFFFFF

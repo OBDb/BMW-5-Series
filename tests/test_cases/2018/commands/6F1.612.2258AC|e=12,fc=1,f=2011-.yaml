@@ -10,5 +10,11 @@ test_cases:
     5SERIES_TERMINAL_V_ELEC: 14.8
   response: 612F1056258AC05C8
 - expected_values:
+    5SERIES_TERMINAL_V_ELEC: 14.9
+  response: 612F1056258AC05D2
+- expected_values:
     5SERIES_TERMINAL_V_ELEC: 15
   response: 612F1056258AC05DC
+- expected_values:
+    5SERIES_TERMINAL_V_ELEC: 15.1
+  response: 612F1056258AC05E6

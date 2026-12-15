@@ -6,3 +6,6 @@ test_cases:
 - expected_values:
     5SERIES_ENG_T_98_112_DEGREES: 89.09454
   response: 612F105624AECE415
+- expected_values:
+    5SERIES_ENG_T_98_112_DEGREES: 89.09607
+  response: 612F105624AECE416

@@ -4,14 +4,11 @@ test_cases:
     5SERIES_BOOST_P_SENS_AVG: 162.0125
   response: 612F1056257C132A1
 - expected_values:
-    5SERIES_BOOST_P_SENS_AVG: 162.2
-  response: 612F1056257C132B0
-- expected_values:
-    5SERIES_BOOST_P_SENS_AVG: 162.3375
-  response: 612F1056257C132BB
-- expected_values:
     5SERIES_BOOST_P_SENS_AVG: 163
   response: 612F1056257C132F0
+- expected_values:
+    5SERIES_BOOST_P_SENS_AVG: 163.35
+  response: 612F1056257C1330C
 - expected_values:
     5SERIES_BOOST_P_SENS_AVG: 177.9875
   response: 612F1056257C1379F

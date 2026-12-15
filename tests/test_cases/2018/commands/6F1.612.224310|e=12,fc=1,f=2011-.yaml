@@ -4,5 +4,8 @@ test_cases:
     5SERIES_TGT_ECT: 0
   response: 612F1056243100000
 - expected_values:
+    5SERIES_TGT_ECT: 97.5
+  response: 612F1056243102616
+- expected_values:
     5SERIES_TGT_ECT: 110
   response: 612F1056243102AF8

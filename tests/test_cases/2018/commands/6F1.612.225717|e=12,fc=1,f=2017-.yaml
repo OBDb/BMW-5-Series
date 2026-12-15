@@ -4,11 +4,8 @@ test_cases:
     5SERIES_ACT_TRANS_INPUT_TQ: 0
   response: 612F1056257170000
 - expected_values:
-    5SERIES_ACT_TRANS_INPUT_TQ: 28.2
-  response: 612F105625717011A
-- expected_values:
-    5SERIES_ACT_TRANS_INPUT_TQ: 28.7
-  response: 612F105625717011F
-- expected_values:
     5SERIES_ACT_TRANS_INPUT_TQ: -28.9
   response: 612F105625717FEDF
+- expected_values:
+    5SERIES_ACT_TRANS_INPUT_TQ: -17.9
+  response: 612F105625717FF4D

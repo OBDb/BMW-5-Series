@@ -1,14 +1,11 @@
 command_id: 6F1.612.22580B|e=12,fc=1,f=2011-
 test_cases:
 - expected_values:
-    5SERIES_INT_MAP: 91.33594
-  response: 612F10562580B5B56
+    5SERIES_INT_MAP: 90.21094
+  response: 612F10562580B5A36
 - expected_values:
-    5SERIES_INT_MAP: 91.35938
-  response: 612F10562580B5B5C
-- expected_values:
-    5SERIES_INT_MAP: 91.73438
-  response: 612F10562580B5BBC
+    5SERIES_INT_MAP: 91.08594
+  response: 612F10562580B5B16
 - expected_values:
     5SERIES_INT_MAP: 100.96094
   response: 612F10562580B64F6

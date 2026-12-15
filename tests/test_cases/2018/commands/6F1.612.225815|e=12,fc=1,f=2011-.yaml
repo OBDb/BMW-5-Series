@@ -11,7 +11,22 @@ test_cases:
   response: 612F105625815029F
 - expected_values:
     5SERIES_BAT_V_12: 0.1884
+  response: 612F10562581502DE
+- expected_values:
+    5SERIES_BAT_V_12: 0.1884
+  response: 612F10562581502E0
+- expected_values:
+    5SERIES_BAT_V_12: 0.1884
   response: 612F10562581502E2
 - expected_values:
     5SERIES_BAT_V_12: 0.1884
   response: 612F10562581502E4
+- expected_values:
+    5SERIES_BAT_V_12: 0.1884
+  response: 612F10562581502E5
+- expected_values:
+    5SERIES_BAT_V_12: 0.1884
+  response: 612F10562581502E6
+- expected_values:
+    5SERIES_BAT_V_12: 0.1884
+  response: 612F10562581502EC

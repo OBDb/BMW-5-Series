@@ -4,8 +4,23 @@ test_cases:
     5SERIES_COORDINATED_TQ: 0
   response: 612F1056258DA0000
 - expected_values:
+    5SERIES_COORDINATED_TQ: 7.03735
+  response: 612F1056258DA1204
+- expected_values:
+    5SERIES_COORDINATED_TQ: 8.34503
+  response: 612F1056258DA155D
+- expected_values:
     5SERIES_COORDINATED_TQ: 9.07745
   response: 612F1056258DA173D
 - expected_values:
     5SERIES_COORDINATED_TQ: 10.08759
   response: 612F1056258DA19D3
+- expected_values:
+    5SERIES_COORDINATED_TQ: 12.04681
+  response: 612F1056258DA1ED7
+- expected_values:
+    5SERIES_COORDINATED_TQ: 19.94781
+  response: 612F1056258DA3311
+- expected_values:
+    5SERIES_COORDINATED_TQ: 31.35223
+  response: 612F1056258DA5043

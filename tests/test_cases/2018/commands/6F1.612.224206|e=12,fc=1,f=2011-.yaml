@@ -4,8 +4,29 @@ test_cases:
     5SERIES_MASS_FLOW_THROUGH_1: 0
   response: 612F1056242060000
 - expected_values:
+    5SERIES_MASS_FLOW_THROUGH_1: 14.4375
+  response: 612F10562420601CE
+- expected_values:
     5SERIES_MASS_FLOW_THROUGH_1: 15.90625
   response: 612F10562420601FD
 - expected_values:
+    5SERIES_MASS_FLOW_THROUGH_1: 16.15625
+  response: 612F1056242060205
+- expected_values:
     5SERIES_MASS_FLOW_THROUGH_1: 16.65625
   response: 612F1056242060215
+- expected_values:
+    5SERIES_MASS_FLOW_THROUGH_1: 16.875
+  response: 612F105624206021C
+- expected_values:
+    5SERIES_MASS_FLOW_THROUGH_1: 32.53125
+  response: 612F1056242060411
+- expected_values:
+    5SERIES_MASS_FLOW_THROUGH_1: 52.5
+  response: 612F1056242060690
+- expected_values:
+    5SERIES_MASS_FLOW_THROUGH_1: 68.875
+  response: 612F105624206089C
+- expected_values:
+    5SERIES_MASS_FLOW_THROUGH_1: 96.03125
+  response: 612F1056242060C01

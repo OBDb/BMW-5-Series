@@ -4,11 +4,5 @@ test_cases:
     5SERIES_FILTERED_SPARK_1: 1.813
   response: 612F1056258E50715
 - expected_values:
-    5SERIES_FILTERED_SPARK_1: 2.153
-  response: 612F1056258E50869
-- expected_values:
-    5SERIES_FILTERED_SPARK_1: 2.347
-  response: 612F1056258E5092B
-- expected_values:
     5SERIES_FILTERED_SPARK_1: 65.53
   response: 612F1056258E5FFFF

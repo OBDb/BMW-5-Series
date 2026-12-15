@@ -4,11 +4,8 @@ test_cases:
     5SERIES_ACT_INT_SPREAD: 0
   response: 612F10562452E0000
 - expected_values:
-    5SERIES_ACT_INT_SPREAD: 64.3
-  response: 612F10562452E0283
-- expected_values:
-    5SERIES_ACT_INT_SPREAD: 93.6
-  response: 612F10562452E03A8
+    5SERIES_ACT_INT_SPREAD: 100.4
+  response: 612F10562452E03EC
 - expected_values:
     5SERIES_ACT_INT_SPREAD: 125
   response: 612F10562452E04E2

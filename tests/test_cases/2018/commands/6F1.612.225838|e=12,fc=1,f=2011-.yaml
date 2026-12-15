@@ -10,5 +10,20 @@ test_cases:
     5SERIES_REL_TQ_MIS_DETECTION: 5.46875
   response: 612F1046258380E
 - expected_values:
+    5SERIES_REL_TQ_MIS_DETECTION: 7.42188
+  response: 612F10462583813
+- expected_values:
     5SERIES_REL_TQ_MIS_DETECTION: 8.20312
   response: 612F10462583815
+- expected_values:
+    5SERIES_REL_TQ_MIS_DETECTION: 10.15625
+  response: 612F1046258381A
+- expected_values:
+    5SERIES_REL_TQ_MIS_DETECTION: 11.71875
+  response: 612F1046258381E
+- expected_values:
+    5SERIES_REL_TQ_MIS_DETECTION: 29.29688
+  response: 612F1046258384B
+- expected_values:
+    5SERIES_REL_TQ_MIS_DETECTION: 37.89062
+  response: 612F10462583861

@@ -4,5 +4,8 @@ test_cases:
     5SERIES_RAW_POS_LO_MECH_STOP: -1.65039
   response: 612F10562576BF966
 - expected_values:
+    5SERIES_RAW_POS_LO_MECH_STOP: -1.51367
+  response: 612F10562576BF9F2
+- expected_values:
     5SERIES_RAW_POS_LO_MECH_STOP: -1.50781
   response: 612F10562576BF9F8

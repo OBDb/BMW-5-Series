@@ -10,5 +10,23 @@ test_cases:
     5SERIES_V_THROTTLE_VLV_1: 0.71655
   response: 612F10562584E024B
 - expected_values:
+    5SERIES_V_THROTTLE_VLV_1: 0.73853
+  response: 612F10562584E025D
+- expected_values:
+    5SERIES_V_THROTTLE_VLV_1: 0.75073
+  response: 612F10562584E0267
+- expected_values:
+    5SERIES_V_THROTTLE_VLV_1: 0.76416
+  response: 612F10562584E0272
+- expected_values:
+    5SERIES_V_THROTTLE_VLV_1: 0.77515
+  response: 612F10562584E027B
+- expected_values:
     5SERIES_V_THROTTLE_VLV_1: 0.81909
   response: 612F10562584E029F
+- expected_values:
+    5SERIES_V_THROTTLE_VLV_1: 1.32812
+  response: 612F10562584E0440
+- expected_values:
+    5SERIES_V_THROTTLE_VLV_1: 1.34155
+  response: 612F10562584E044B

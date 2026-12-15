@@ -7,8 +7,14 @@ test_cases:
     5SERIES_MAX_FROZEN_SUP_V: 12.4
   response: 612F10462586D7C
 - expected_values:
+    5SERIES_MAX_FROZEN_SUP_V: 14.6
+  response: 612F10462586D92
+- expected_values:
     5SERIES_MAX_FROZEN_SUP_V: 14.7
   response: 612F10462586D93
 - expected_values:
     5SERIES_MAX_FROZEN_SUP_V: 14.8
   response: 612F10462586D94
+- expected_values:
+    5SERIES_MAX_FROZEN_SUP_V: 14.9
+  response: 612F10462586D95

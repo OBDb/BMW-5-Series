@@ -7,5 +7,11 @@ test_cases:
     5SERIES_QUALITY_INTERNAL_RES: 0.078
   response: 612F1046259AF27
 - expected_values:
+    5SERIES_QUALITY_INTERNAL_RES: 0.08
+  response: 612F1046259AF28
+- expected_values:
     5SERIES_QUALITY_INTERNAL_RES: 0.104
   response: 612F1046259AF34
+- expected_values:
+    5SERIES_QUALITY_INTERNAL_RES: 0.106
+  response: 612F1046259AF35

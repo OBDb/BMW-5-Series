@@ -7,11 +7,26 @@ test_cases:
     5SERIES_MAX_ENG_T_REACHED: 96.06
   response: 612F1056255160E6C
 - expected_values:
+    5SERIES_MAX_ENG_T_REACHED: 100.06
+  response: 612F1056255160E94
+- expected_values:
     5SERIES_MAX_ENG_T_REACHED: 101.16
   response: 612F1056255160E9F
+- expected_values:
+    5SERIES_MAX_ENG_T_REACHED: 105.36
+  response: 612F1056255160EC9
+- expected_values:
+    5SERIES_MAX_ENG_T_REACHED: 107.66
+  response: 612F1056255160EE0
+- expected_values:
+    5SERIES_MAX_ENG_T_REACHED: 107.76
+  response: 612F1056255160EE1
 - expected_values:
     5SERIES_MAX_ENG_T_REACHED: 108.36
   response: 612F1056255160EE7
 - expected_values:
     5SERIES_MAX_ENG_T_REACHED: 108.56
   response: 612F1056255160EE9
+- expected_values:
+    5SERIES_MAX_ENG_T_REACHED: 108.96
+  response: 612F1056255160EED

@@ -1,11 +1,32 @@
 command_id: 6F1.612.2256FA|e=12,fc=1,f=2017-
 test_cases:
 - expected_values:
+    5SERIES_MAX_PERMISSIBLE_VEH: 0.833
+  response: 612F1056256FA0341
+- expected_values:
+    5SERIES_MAX_PERMISSIBLE_VEH: 1.238
+  response: 612F1056256FA04D6
+- expected_values:
+    5SERIES_MAX_PERMISSIBLE_VEH: 1.633
+  response: 612F1056256FA0661
+- expected_values:
+    5SERIES_MAX_PERMISSIBLE_VEH: 2.352
+  response: 612F1056256FA0930
+- expected_values:
+    5SERIES_MAX_PERMISSIBLE_VEH: 2.677
+  response: 612F1056256FA0A75
+- expected_values:
     5SERIES_MAX_PERMISSIBLE_VEH: 2.862
   response: 612F1056256FA0B2E
+- expected_values:
+    5SERIES_MAX_PERMISSIBLE_VEH: 3.015
+  response: 612F1056256FA0BC7
 - expected_values:
     5SERIES_MAX_PERMISSIBLE_VEH: 3.179
   response: 612F1056256FA0C6B
 - expected_values:
     5SERIES_MAX_PERMISSIBLE_VEH: 3.18
   response: 612F1056256FA0C6C
+- expected_values:
+    5SERIES_MAX_PERMISSIBLE_VEH: 3.698
+  response: 612F1056256FA0E72

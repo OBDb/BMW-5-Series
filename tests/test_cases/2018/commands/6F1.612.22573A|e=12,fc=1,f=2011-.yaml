@@ -4,11 +4,20 @@ test_cases:
     5SERIES_INT_MANIFOLD_TGT_P: 0
   response: 612F10562573A0000
 - expected_values:
+    5SERIES_INT_MANIFOLD_TGT_P: 3.8125
+  response: 612F10562573A03D0
+- expected_values:
     5SERIES_INT_MANIFOLD_TGT_P: 8.98438
   response: 612F10562573A08FC
 - expected_values:
     5SERIES_INT_MANIFOLD_TGT_P: 9.29688
   response: 612F10562573A094C
 - expected_values:
+    5SERIES_INT_MANIFOLD_TGT_P: 9.53516
+  response: 612F10562573A0989
+- expected_values:
     5SERIES_INT_MANIFOLD_TGT_P: 9.63672
   response: 612F10562573A09A3
+- expected_values:
+    5SERIES_INT_MANIFOLD_TGT_P: 10.10938
+  response: 612F10562573A0A1C

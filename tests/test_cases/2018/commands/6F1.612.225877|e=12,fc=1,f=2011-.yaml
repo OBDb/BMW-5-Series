@@ -4,8 +4,23 @@ test_cases:
     5SERIES_VARIABLE_VLV_TIM_MOTOR: 30
   response: 612F105625877001E
 - expected_values:
+    5SERIES_VARIABLE_VLV_TIM_MOTOR: 60
+  response: 612F105625877003C
+- expected_values:
     5SERIES_VARIABLE_VLV_TIM_MOTOR: 90
   response: 612F105625877005A
 - expected_values:
     5SERIES_VARIABLE_VLV_TIM_MOTOR: 120
   response: 612F1056258770078
+- expected_values:
+    5SERIES_VARIABLE_VLV_TIM_MOTOR: 180
+  response: 612F10562587700B4
+- expected_values:
+    5SERIES_VARIABLE_VLV_TIM_MOTOR: 210
+  response: 612F10562587700D2
+- expected_values:
+    5SERIES_VARIABLE_VLV_TIM_MOTOR: 300
+  response: 612F105625877012C
+- expected_values:
+    5SERIES_VARIABLE_VLV_TIM_MOTOR: 330
+  response: 612F105625877014A

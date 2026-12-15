@@ -7,5 +7,11 @@ test_cases:
     5SERIES_MIN_ENG_T_REACHED: 93.66
   response: 612F1056255170E54
 - expected_values:
+    5SERIES_MIN_ENG_T_REACHED: 94.26
+  response: 612F1056255170E5A
+- expected_values:
     5SERIES_MIN_ENG_T_REACHED: 95.16
   response: 612F1056255170E63
+- expected_values:
+    5SERIES_MIN_ENG_T_REACHED: 97.36
+  response: 612F1056255170E79

@@ -4,11 +4,23 @@ test_cases:
     5SERIES_CURRENT_OUTPUT_IGN: 0
   response: 612F10462562400
 - expected_values:
+    5SERIES_CURRENT_OUTPUT_IGN: 2.25
+  response: 612F10462562403
+- expected_values:
     5SERIES_CURRENT_OUTPUT_IGN: 3.75
   response: 612F10462562405
 - expected_values:
     5SERIES_CURRENT_OUTPUT_IGN: 6
   response: 612F10462562408
+- expected_values:
+    5SERIES_CURRENT_OUTPUT_IGN: 16.5
+  response: 612F10462562416
+- expected_values:
+    5SERIES_CURRENT_OUTPUT_IGN: -9
+  response: 612F104625624F4
+- expected_values:
+    5SERIES_CURRENT_OUTPUT_IGN: -7.5
+  response: 612F104625624F6
 - expected_values:
     5SERIES_CURRENT_OUTPUT_IGN: -2.25
   response: 612F104625624FD

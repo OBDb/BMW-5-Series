@@ -7,5 +7,11 @@ test_cases:
     5SERIES_BAT_V_RECORDED_ANALOG: 12.5286
   response: 612F10462583C85
 - expected_values:
+    5SERIES_BAT_V_RECORDED_ANALOG: 14.601
+  response: 612F10462583C9B
+- expected_values:
     5SERIES_BAT_V_RECORDED_ANALOG: 14.6952
   response: 612F10462583C9C
+- expected_values:
+    5SERIES_BAT_V_RECORDED_ANALOG: 14.9778
+  response: 612F10462583C9F

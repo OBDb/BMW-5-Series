@@ -7,8 +7,20 @@ test_cases:
     5SERIES_V_P_SENS_BEFORE: 1.96289
   response: 612F1056258DE0192
 - expected_values:
+    5SERIES_V_P_SENS_BEFORE: 1.96777
+  response: 612F1056258DE0193
+- expected_values:
     5SERIES_V_P_SENS_BEFORE: 1.97266
   response: 612F1056258DE0194
 - expected_values:
     5SERIES_V_P_SENS_BEFORE: 1.97754
   response: 612F1056258DE0195
+- expected_values:
+    5SERIES_V_P_SENS_BEFORE: 1.98242
+  response: 612F1056258DE0196
+- expected_values:
+    5SERIES_V_P_SENS_BEFORE: 2.03613
+  response: 612F1056258DE01A1
+- expected_values:
+    5SERIES_V_P_SENS_BEFORE: 2.11426
+  response: 612F1056258DE01B1

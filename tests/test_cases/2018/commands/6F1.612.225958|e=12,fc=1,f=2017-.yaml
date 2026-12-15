@@ -4,5 +4,8 @@ test_cases:
     5SERIES_COMPONENT_T_RAW: 58.86
   response: 612F1056259580CF8
 - expected_values:
+    5SERIES_COMPONENT_T_RAW: 58.96
+  response: 612F1056259580CF9
+- expected_values:
     5SERIES_COMPONENT_T_RAW: 59.36
   response: 612F1056259580CFD

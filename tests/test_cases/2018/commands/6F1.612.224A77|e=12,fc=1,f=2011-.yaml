@@ -4,8 +4,14 @@ test_cases:
     5SERIES_OUTPUT_DUTY_TANK: 0
   response: 612F105624A770000
 - expected_values:
+    5SERIES_OUTPUT_DUTY_TANK: 39.17847
+  response: 612F105624A77644C
+- expected_values:
     5SERIES_OUTPUT_DUTY_TANK: 53.45306
   response: 612F105624A7788D7
+- expected_values:
+    5SERIES_OUTPUT_DUTY_TANK: 54.03442
+  response: 612F105624A778A54
 - expected_values:
     5SERIES_OUTPUT_DUTY_TANK: 68.60504
   response: 612F105624A77AFA1
