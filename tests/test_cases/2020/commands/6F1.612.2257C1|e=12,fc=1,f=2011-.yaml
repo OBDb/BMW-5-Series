@@ -1,0 +1,8 @@
+command_id: 6F1.612.2257C1|e=12,fc=1,f=2011-
+test_cases:
+- expected_values:
+    5SERIES_BOOST_P_SENS_AVG: 157.975
+  response: 612F1056257C1315E
+- expected_values:
+    5SERIES_BOOST_P_SENS_AVG: 158.575
+  response: 612F1056257C1318E

@@ -1,0 +1,8 @@
+command_id: 6F1.612.225812|e=12,fc=1,f=2011-
+test_cases:
+- expected_values:
+    5SERIES_AIR_MASS_METER_FLOW: 11.1
+  response: 612F105625812006F
+- expected_values:
+    5SERIES_AIR_MASS_METER_FLOW: 17.3
+  response: 612F10562581200AD

@@ -1,0 +1,8 @@
+command_id: 6F1.612.225909|e=12,fc=1,f=2017-
+test_cases:
+- expected_values:
+    5SERIES_MIN_FROZEN_SUP_V: 13
+  response: 612F10462590982
+- expected_values:
+    5SERIES_MIN_FROZEN_SUP_V: 13.1
+  response: 612F10462590983

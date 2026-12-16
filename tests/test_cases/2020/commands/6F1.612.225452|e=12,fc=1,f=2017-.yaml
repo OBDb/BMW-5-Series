@@ -1,0 +1,5 @@
+command_id: 6F1.612.225452|e=12,fc=1,f=2017-
+test_cases:
+- expected_values:
+    5SERIES_OIL_LEVEL_MIN: 79.6875
+  response: 612F1056254520110

@@ -1,0 +1,8 @@
+command_id: 6F1.612.2256FA|e=12,fc=1,f=2017-
+test_cases:
+- expected_values:
+    5SERIES_MAX_PERMISSIBLE_VEH: 0.955
+  response: 612F1056256FA03BB
+- expected_values:
+    5SERIES_MAX_PERMISSIBLE_VEH: 2.459
+  response: 612F1056256FA099B

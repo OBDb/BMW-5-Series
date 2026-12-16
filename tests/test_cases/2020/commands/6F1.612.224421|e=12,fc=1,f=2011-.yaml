@@ -1,0 +1,8 @@
+command_id: 6F1.612.224421|e=12,fc=1,f=2011-
+test_cases:
+- expected_values:
+    5SERIES_OIL_P_REGULATOR_P: 0.0047
+  response: 612F105624421009A
+- expected_values:
+    5SERIES_OIL_P_REGULATOR_P: -0.00201
+  response: 612F105624421FFBE
