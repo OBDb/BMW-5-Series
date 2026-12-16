@@ -1,0 +1,8 @@
+command_id: 6F1.612.22594B|e=12,fc=1,f=2017-
+test_cases:
+- expected_values:
+    5SERIES_FUEL_PMP_CTRL_DUTY: 26.17
+  response: 612F10562594B0A39
+- expected_values:
+    5SERIES_FUEL_PMP_CTRL_DUTY: 27.07
+  response: 612F10562594B0A93

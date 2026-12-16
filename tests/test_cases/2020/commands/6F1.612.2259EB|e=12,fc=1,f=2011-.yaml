@@ -1,0 +1,8 @@
+command_id: 6F1.612.2259EB|e=12,fc=1,f=2011-
+test_cases:
+- expected_values:
+    5SERIES_VSS_FRONT_OR_REAR: 0
+  response: 612F1056259EB0000
+- expected_values:
+    5SERIES_VSS_FRONT_OR_REAR: 45.5
+  response: 612F1056259EB16C0

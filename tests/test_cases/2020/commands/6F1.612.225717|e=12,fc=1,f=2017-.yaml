@@ -1,0 +1,8 @@
+command_id: 6F1.612.225717|e=12,fc=1,f=2017-
+test_cases:
+- expected_values:
+    5SERIES_ACT_TRANS_INPUT_TQ: 56.9
+  response: 612F1056257170239
+- expected_values:
+    5SERIES_ACT_TRANS_INPUT_TQ: -3.6
+  response: 612F105625717FFDC

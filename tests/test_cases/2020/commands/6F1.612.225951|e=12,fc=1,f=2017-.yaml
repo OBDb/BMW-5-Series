@@ -1,0 +1,8 @@
+command_id: 6F1.612.225951|e=12,fc=1,f=2017-
+test_cases:
+- expected_values:
+    5SERIES_ACT_OP_V: 13.75
+  response: 612F10462595137
+- expected_values:
+    5SERIES_ACT_OP_V: 14
+  response: 612F10462595138

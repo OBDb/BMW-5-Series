@@ -1,0 +1,8 @@
+command_id: 6F1.612.22480D|e=12,fc=1,f=2011-
+test_cases:
+- expected_values:
+    5SERIES_ROAD_LONGITUDINAL: -0.3
+  response: 612F10562480D04FA
+- expected_values:
+    5SERIES_ROAD_LONGITUDINAL: -0.2
+  response: 612F10562480D04FC

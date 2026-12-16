@@ -1,0 +1,5 @@
+command_id: 6F1.612.2258CC|e=12,fc=1,f=2011-
+test_cases:
+- expected_values:
+    5SERIES_TQ_LOSS_MONITORING: 6.69861
+  response: 612F1056258CC0893

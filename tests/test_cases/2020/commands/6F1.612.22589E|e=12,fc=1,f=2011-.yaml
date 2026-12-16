@@ -1,0 +1,8 @@
+command_id: 6F1.612.22589E|e=12,fc=1,f=2011-
+test_cases:
+- expected_values:
+    5SERIES_TGT_ECCENTRIC_ANG_VVT: 27.6
+  response: 612F10562589E0114
+- expected_values:
+    5SERIES_TGT_ECCENTRIC_ANG_VVT: 94.1
+  response: 612F10562589E03AD
