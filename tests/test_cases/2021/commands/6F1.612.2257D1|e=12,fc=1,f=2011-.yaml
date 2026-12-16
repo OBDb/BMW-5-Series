@@ -1,0 +1,26 @@
+command_id: 6F1.612.2257D1|e=12,fc=1,f=2011-
+test_cases:
+- expected_values:
+    5SERIES_P_SUCTION_JET_PMP: 97.92969
+  response: 612F1056257D161EE
+- expected_values:
+    5SERIES_P_SUCTION_JET_PMP: 98.04297
+  response: 612F1056257D1620B
+- expected_values:
+    5SERIES_P_SUCTION_JET_PMP: 98.09375
+  response: 612F1056257D16218
+- expected_values:
+    5SERIES_P_SUCTION_JET_PMP: 98.13281
+  response: 612F1056257D16222
+- expected_values:
+    5SERIES_P_SUCTION_JET_PMP: 98.14062
+  response: 612F1056257D16224
+- expected_values:
+    5SERIES_P_SUCTION_JET_PMP: 98.14453
+  response: 612F1056257D16225
+- expected_values:
+    5SERIES_P_SUCTION_JET_PMP: 98.14844
+  response: 612F1056257D16226
+- expected_values:
+    5SERIES_P_SUCTION_JET_PMP: 98.15625
+  response: 612F1056257D16228

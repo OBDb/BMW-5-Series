@@ -1,0 +1,20 @@
+command_id: 6F1.612.22553B|e=12,fc=1,f=2017-
+test_cases:
+- expected_values:
+    5SERIES_TGT_WHL_TQ_ACCEL: 3
+  response: 612F10562553B0003
+- expected_values:
+    5SERIES_TGT_WHL_TQ_ACCEL: 324
+  response: 612F10562553B0144
+- expected_values:
+    5SERIES_TGT_WHL_TQ_ACCEL: -947
+  response: 612F10562553BFC4D
+- expected_values:
+    5SERIES_TGT_WHL_TQ_ACCEL: -535
+  response: 612F10562553BFDE9
+- expected_values:
+    5SERIES_TGT_WHL_TQ_ACCEL: -368
+  response: 612F10562553BFE90
+- expected_values:
+    5SERIES_TGT_WHL_TQ_ACCEL: -290
+  response: 612F10562553BFEDE

@@ -1,0 +1,26 @@
+command_id: 6F1.612.225537|e=12,fc=1,f=2017-
+test_cases:
+- expected_values:
+    5SERIES_ELEC_MOTOR_SPD: 0
+  response: 612F1056255372710
+- expected_values:
+    5SERIES_ELEC_MOTOR_SPD: 765.5
+  response: 612F1056255372D0B
+- expected_values:
+    5SERIES_ELEC_MOTOR_SPD: 791.5
+  response: 612F1056255372D3F
+- expected_values:
+    5SERIES_ELEC_MOTOR_SPD: 1320.5
+  response: 612F1056255373161
+- expected_values:
+    5SERIES_ELEC_MOTOR_SPD: 1607
+  response: 612F105625537339E
+- expected_values:
+    5SERIES_ELEC_MOTOR_SPD: 1635
+  response: 612F10562553733D6
+- expected_values:
+    5SERIES_ELEC_MOTOR_SPD: 2398.5
+  response: 612F10562553739CD
+- expected_values:
+    5SERIES_ELEC_MOTOR_SPD: 3168.5
+  response: 612F1056255373FD1

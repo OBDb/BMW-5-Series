@@ -1,0 +1,29 @@
+command_id: 6F1.612.225658|e=12,fc=1,f=2017-
+test_cases:
+- expected_values:
+    5SERIES_FILTERED_RAIL_P_ACT_P: 15.84
+  response: 612F1056256580318
+- expected_values:
+    5SERIES_FILTERED_RAIL_P_ACT_P: 15.94
+  response: 612F105625658031D
+- expected_values:
+    5SERIES_FILTERED_RAIL_P_ACT_P: 16.28
+  response: 612F105625658032E
+- expected_values:
+    5SERIES_FILTERED_RAIL_P_ACT_P: 16.4
+  response: 612F1056256580334
+- expected_values:
+    5SERIES_FILTERED_RAIL_P_ACT_P: 16.52
+  response: 612F105625658033A
+- expected_values:
+    5SERIES_FILTERED_RAIL_P_ACT_P: 16.62
+  response: 612F105625658033F
+- expected_values:
+    5SERIES_FILTERED_RAIL_P_ACT_P: 16.74
+  response: 612F1056256580345
+- expected_values:
+    5SERIES_FILTERED_RAIL_P_ACT_P: 16.84
+  response: 612F105625658034A
+- expected_values:
+    5SERIES_FILTERED_RAIL_P_ACT_P: 17.18
+  response: 612F105625658035B

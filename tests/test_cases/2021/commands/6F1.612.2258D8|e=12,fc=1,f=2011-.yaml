@@ -1,0 +1,29 @@
+command_id: 6F1.612.2258D8|e=12,fc=1,f=2011-
+test_cases:
+- expected_values:
+    5SERIES_THROTTLE_VLV_ANG_TGT_ACT: 0.02441
+  response: 612F1056258D80001
+- expected_values:
+    5SERIES_THROTTLE_VLV_ANG_TGT_ACT: 0.04883
+  response: 612F1056258D80002
+- expected_values:
+    5SERIES_THROTTLE_VLV_ANG_TGT_ACT: -0.29297
+  response: 612F1056258D8FFF4
+- expected_values:
+    5SERIES_THROTTLE_VLV_ANG_TGT_ACT: -0.24414
+  response: 612F1056258D8FFF6
+- expected_values:
+    5SERIES_THROTTLE_VLV_ANG_TGT_ACT: -0.1709
+  response: 612F1056258D8FFF9
+- expected_values:
+    5SERIES_THROTTLE_VLV_ANG_TGT_ACT: -0.12207
+  response: 612F1056258D8FFFB
+- expected_values:
+    5SERIES_THROTTLE_VLV_ANG_TGT_ACT: -0.09766
+  response: 612F1056258D8FFFC
+- expected_values:
+    5SERIES_THROTTLE_VLV_ANG_TGT_ACT: -0.07324
+  response: 612F1056258D8FFFD
+- expected_values:
+    5SERIES_THROTTLE_VLV_ANG_TGT_ACT: -0.02441
+  response: 612F1056258D8FFFF
