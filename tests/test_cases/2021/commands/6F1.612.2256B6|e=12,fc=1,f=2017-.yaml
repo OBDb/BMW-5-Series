@@ -1,0 +1,8 @@
+command_id: 6F1.612.2256B6|e=12,fc=1,f=2017-
+test_cases:
+- expected_values:
+    5SERIES_AVG_P_SENS_ALL_P: 98.325
+  response: 612F1056256B61EBA
+- expected_values:
+    5SERIES_AVG_P_SENS_ALL_P: 819
+  response: 612F1056256B6FFFF

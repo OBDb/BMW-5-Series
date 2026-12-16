@@ -1,0 +1,14 @@
+command_id: 6F1.612.22575F|e=12,fc=1,f=2017-
+test_cases:
+- expected_values:
+    5SERIES_REL_ST_CHG: 0.8575
+  response: 612F10562575F217F
+- expected_values:
+    5SERIES_REL_ST_CHG: 0.8936
+  response: 612F10562575F22E8
+- expected_values:
+    5SERIES_REL_ST_CHG: 0.9226
+  response: 612F10562575F240A
+- expected_values:
+    5SERIES_REL_ST_CHG: 0.9519
+  response: 612F10562575F252F

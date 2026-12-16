@@ -1,0 +1,14 @@
+command_id: 6F1.612.224603|e=12,fc=1,f=2011-
+test_cases:
+- expected_values:
+    5SERIES_INLET_VLV_LIFT_TGT: 1.868
+  response: 612F105624603074C
+- expected_values:
+    5SERIES_INLET_VLV_LIFT_TGT: 1.869
+  response: 612F105624603074D
+- expected_values:
+    5SERIES_INLET_VLV_LIFT_TGT: 1.871
+  response: 612F105624603074F
+- expected_values:
+    5SERIES_INLET_VLV_LIFT_TGT: 1.872
+  response: 612F1056246030750

@@ -1,0 +1,14 @@
+command_id: 6F1.612.225634|e=12,fc=1,f=2017-
+test_cases:
+- expected_values:
+    5SERIES_ENG_COMPUTER_SUP_V: 14720
+  response: 612F10562563402E0
+- expected_values:
+    5SERIES_ENG_COMPUTER_SUP_V: 14740
+  response: 612F10562563402E1
+- expected_values:
+    5SERIES_ENG_COMPUTER_SUP_V: 14800
+  response: 612F10562563402E4
+- expected_values:
+    5SERIES_ENG_COMPUTER_SUP_V: 14820
+  response: 612F10562563402E5

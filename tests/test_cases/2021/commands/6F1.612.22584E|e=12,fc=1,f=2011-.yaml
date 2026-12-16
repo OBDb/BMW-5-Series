@@ -1,0 +1,14 @@
+command_id: 6F1.612.22584E|e=12,fc=1,f=2011-
+test_cases:
+- expected_values:
+    5SERIES_V_THROTTLE_VLV_1: 1.72119
+  response: 612F10562584E0582
+- expected_values:
+    5SERIES_V_THROTTLE_VLV_1: 1.72241
+  response: 612F10562584E0583
+- expected_values:
+    5SERIES_V_THROTTLE_VLV_1: 1.72363
+  response: 612F10562584E0584
+- expected_values:
+    5SERIES_V_THROTTLE_VLV_1: 1.7334
+  response: 612F10562584E058C

@@ -1,0 +1,26 @@
+command_id: 6F1.612.225513|e=12,fc=1,f=2017-
+test_cases:
+- expected_values:
+    5SERIES_AAT_UNFILTERED: 12
+  response: 612F10462551368
+- expected_values:
+    5SERIES_AAT_UNFILTERED: 12.5
+  response: 612F10462551369
+- expected_values:
+    5SERIES_AAT_UNFILTERED: 13.5
+  response: 612F1046255136B
+- expected_values:
+    5SERIES_AAT_UNFILTERED: 14.5
+  response: 612F1046255136D
+- expected_values:
+    5SERIES_AAT_UNFILTERED: 15
+  response: 612F1046255136E
+- expected_values:
+    5SERIES_AAT_UNFILTERED: 16
+  response: 612F10462551370
+- expected_values:
+    5SERIES_AAT_UNFILTERED: 16.5
+  response: 612F10462551371
+- expected_values:
+    5SERIES_AAT_UNFILTERED: 17
+  response: 612F10462551372

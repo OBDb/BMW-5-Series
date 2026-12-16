@@ -1,0 +1,32 @@
+command_id: 6F1.612.2257D2|e=12,fc=1,f=2017-
+test_cases:
+- expected_values:
+    5SERIES_EJECTOR_PMP_P_RAW: 97.68359
+  response: 612F1056257D261AF
+- expected_values:
+    5SERIES_EJECTOR_PMP_P_RAW: 97.83594
+  response: 612F1056257D261D6
+- expected_values:
+    5SERIES_EJECTOR_PMP_P_RAW: 97.84766
+  response: 612F1056257D261D9
+- expected_values:
+    5SERIES_EJECTOR_PMP_P_RAW: 97.85547
+  response: 612F1056257D261DB
+- expected_values:
+    5SERIES_EJECTOR_PMP_P_RAW: 97.88672
+  response: 612F1056257D261E3
+- expected_values:
+    5SERIES_EJECTOR_PMP_P_RAW: 97.89062
+  response: 612F1056257D261E4
+- expected_values:
+    5SERIES_EJECTOR_PMP_P_RAW: 97.89453
+  response: 612F1056257D261E5
+- expected_values:
+    5SERIES_EJECTOR_PMP_P_RAW: 97.89844
+  response: 612F1056257D261E6
+- expected_values:
+    5SERIES_EJECTOR_PMP_P_RAW: 97.90625
+  response: 612F1056257D261E8
+- expected_values:
+    5SERIES_EJECTOR_PMP_P_RAW: 97.91016
+  response: 612F1056257D261E9

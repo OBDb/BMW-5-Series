@@ -1,0 +1,8 @@
+command_id: 6F1.612.225519|e=12,fc=1,f=2017-
+test_cases:
+- expected_values:
+    5SERIES_MAX_RAW_IAT: 13.66
+  response: 612F1056255190B34
+- expected_values:
+    5SERIES_MAX_RAW_IAT: 14.76
+  response: 612F1056255190B3F

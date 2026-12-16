@@ -1,0 +1,26 @@
+command_id: 6F1.612.225821|e=12,fc=1,f=2011-
+test_cases:
+- expected_values:
+    5SERIES_CTRL_UNIT_T: 17.25
+  response: 612F10462582157
+- expected_values:
+    5SERIES_CTRL_UNIT_T: 20.25
+  response: 612F1046258215B
+- expected_values:
+    5SERIES_CTRL_UNIT_T: 21.75
+  response: 612F1046258215D
+- expected_values:
+    5SERIES_CTRL_UNIT_T: 22.5
+  response: 612F1046258215E
+- expected_values:
+    5SERIES_CTRL_UNIT_T: 24
+  response: 612F10462582160
+- expected_values:
+    5SERIES_CTRL_UNIT_T: 24.75
+  response: 612F10462582161
+- expected_values:
+    5SERIES_CTRL_UNIT_T: 25.5
+  response: 612F10462582162
+- expected_values:
+    5SERIES_CTRL_UNIT_T: 26.25
+  response: 612F10462582163

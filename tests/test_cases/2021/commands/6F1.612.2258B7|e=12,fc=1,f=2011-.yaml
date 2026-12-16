@@ -1,0 +1,26 @@
+command_id: 6F1.612.2258B7|e=12,fc=1,f=2011-
+test_cases:
+- expected_values:
+    5SERIES_CURRENT_BRAKE_P: 0
+  response: 612F1046258B700
+- expected_values:
+    5SERIES_CURRENT_BRAKE_P: 0.8
+  response: 612F1046258B708
+- expected_values:
+    5SERIES_CURRENT_BRAKE_P: 0.9
+  response: 612F1046258B709
+- expected_values:
+    5SERIES_CURRENT_BRAKE_P: 1.1
+  response: 612F1046258B70B
+- expected_values:
+    5SERIES_CURRENT_BRAKE_P: 1.2
+  response: 612F1046258B70C
+- expected_values:
+    5SERIES_CURRENT_BRAKE_P: 1.8
+  response: 612F1046258B712
+- expected_values:
+    5SERIES_CURRENT_BRAKE_P: 2
+  response: 612F1046258B714
+- expected_values:
+    5SERIES_CURRENT_BRAKE_P: 3
+  response: 612F1046258B71E
