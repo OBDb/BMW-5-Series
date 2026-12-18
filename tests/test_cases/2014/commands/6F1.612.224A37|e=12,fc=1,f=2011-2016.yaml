@@ -1,0 +1,5 @@
+command_id: 6F1.612.224A37|e=12,fc=1,f=2011-2016
+test_cases:
+- expected_values:
+    5SERIES_NORM_REFERENCE_LEVEL_1: 4.0625
+  response: 612F105624A370340

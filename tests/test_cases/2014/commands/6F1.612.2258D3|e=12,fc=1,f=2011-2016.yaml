@@ -1,0 +1,5 @@
+command_id: 6F1.612.2258D3|e=12,fc=1,f=2011-2016
+test_cases:
+- expected_values:
+    5SERIES_AIR_DAMPER_ACT_POS_DEGREES_12: 5.01961
+  response: 612F1046258D30A

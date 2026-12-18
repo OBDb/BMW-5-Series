@@ -1,0 +1,5 @@
+command_id: 6F1.612.224AF2|e=12,fc=1,f=2011-2016
+test_cases:
+- expected_values:
+    5SERIES_EOT_110_DEGREES_135: 0.99335
+  response: 612F105624AF2028B
