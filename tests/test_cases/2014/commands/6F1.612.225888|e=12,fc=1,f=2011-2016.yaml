@@ -1,0 +1,5 @@
+command_id: 6F1.612.225888|e=12,fc=1,f=2011-2016
+test_cases:
+- expected_values:
+    5SERIES_V_KNOCK_CYL_4_SLAVE_8: 0.18692
+  response: 612F1056258880992

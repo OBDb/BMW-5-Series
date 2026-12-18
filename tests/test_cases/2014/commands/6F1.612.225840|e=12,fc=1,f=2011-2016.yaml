@@ -1,0 +1,5 @@
+command_id: 6F1.612.225840|e=12,fc=1,f=2011-2016
+test_cases:
+- expected_values:
+    5SERIES_THROTTLE_ANG: 6.00891
+  response: 612F1056258400F62

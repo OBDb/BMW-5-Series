@@ -1,0 +1,5 @@
+command_id: 6F1.612.22582E|e=12,fc=1,f=2011-
+test_cases:
+- expected_values:
+    5SERIES_MODELED_TRANS_OIL_T: 27
+  response: 612F10562582E0A8C

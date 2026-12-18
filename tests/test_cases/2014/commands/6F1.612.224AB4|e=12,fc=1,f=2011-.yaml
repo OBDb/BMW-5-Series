@@ -1,0 +1,7 @@
+command_id: 6F1.612.224AB4|e=12,fc=1,f=2011-
+test_cases:
+- expected_values:
+    5SERIES_OP_HOURS_CNT: 20539882.7
+  response: |-
+    612F11007624AB40C3E
+    612F121232BFFFFFFFF

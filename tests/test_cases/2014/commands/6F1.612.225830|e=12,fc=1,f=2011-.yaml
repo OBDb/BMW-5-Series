@@ -1,0 +1,5 @@
+command_id: 6F1.612.225830|e=12,fc=1,f=2011-
+test_cases:
+- expected_values:
+    5SERIES_DYNAMIC_WIDE_RANGE: 1.229
+  response: 612F10562583013AA

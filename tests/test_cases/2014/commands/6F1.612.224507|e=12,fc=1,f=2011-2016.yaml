@@ -1,0 +1,5 @@
+command_id: 6F1.612.224507|e=12,fc=1,f=2011-2016
+test_cases:
+- expected_values:
+    5SERIES_EXH_CAM_POS: 631.4
+  response: 612F10562450718AA
