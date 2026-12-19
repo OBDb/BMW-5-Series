@@ -4,5 +4,8 @@ test_cases:
     5SERIES_INLET_T_OIL_P: 40.9
   response: 612F1056244200199
 - expected_values:
+    5SERIES_INLET_T_OIL_P: 90.5
+  response: 612F1056244200389
+- expected_values:
     5SERIES_INLET_T_OIL_P: 92.3
   response: 612F105624420039B

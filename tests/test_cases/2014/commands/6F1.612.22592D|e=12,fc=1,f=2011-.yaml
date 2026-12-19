@@ -1,0 +1,5 @@
+command_id: 6F1.612.22592D|e=12,fc=1,f=2011-
+test_cases:
+- expected_values:
+    5SERIES_CRANK_ANGULAR_OFFSET: -0.10986
+  response: 612F10562592DFFFB

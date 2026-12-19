@@ -3,3 +3,6 @@ test_cases:
 - expected_values:
     5SERIES_SHUTDOWN_TIME: 17
   response: 612F1056258230011
+- expected_values:
+    5SERIES_SHUTDOWN_TIME: 47
+  response: 612F105625823002F

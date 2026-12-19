@@ -1,5 +1,8 @@
 command_id: 6F1.612.224409|e=12,fc=1,f=2011-2016
 test_cases:
 - expected_values:
+    5SERIES_UNFILTERED_OIL_LEVEL: 70.89844
+  response: 612F104624409F2
+- expected_values:
     5SERIES_UNFILTERED_OIL_LEVEL: 71.77734
   response: 612F104624409F5

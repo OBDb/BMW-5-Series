@@ -1,5 +1,8 @@
 command_id: 6F1.612.225817|e=12,fc=1,f=2011-
 test_cases:
 - expected_values:
+    5SERIES_AAT_12_2: 21
+  response: 612F1046258175C
+- expected_values:
     5SERIES_AAT_12_2: 21.75
   response: 612F1046258175D

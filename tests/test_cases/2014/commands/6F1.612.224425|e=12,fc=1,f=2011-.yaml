@@ -4,5 +4,8 @@ test_cases:
     5SERIES_OIL_SUMP_T: 24
   response: 612F10562442500F0
 - expected_values:
+    5SERIES_OIL_SUMP_T: 78
+  response: 612F105624425030C
+- expected_values:
     5SERIES_OIL_SUMP_T: 91
   response: 612F105624425038E
