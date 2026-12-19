@@ -253,7 +253,7 @@
   "signals": [
     {"id": "5SERIES_FUEL_CONS_SINCE_LAST", "path": "Engine", "fmt": { "len": 32, "max": 524287, "div": 8192, "unit": "scalar" }, "name": "Fuel consumption since the last oil change"}
   ]},
-{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "dbg": true, "cmd": {"22": "4404"}, "freq": 3600, "filter": { "from": 2011 },
+{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "cmd": {"22": "4404"}, "freq": 3600, "filter": { "from": 2011 }, "dbgfilter": { "to": 2013, "from": 2015 },
   "signals": [
     {"id": "5SERIES_KILOMETERS_OIL", "path": "Engine", "fmt": { "len": 16, "max": 655350, "mul": 10, "unit": "kilometers" }, "name": "Kilometers of oil"}
   ]},
@@ -285,7 +285,7 @@
   "signals": [
     {"id": "5SERIES_REMAINING_DIST", "path": "Engine", "fmt": { "len": 16, "max": 327670, "min": -327680, "mul": 10, "sign": true, "unit": "scalar" }, "name": "Remaining distance derived from fuel consumption"}
   ]},
-{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "dbg": true, "cmd": {"22": "4412"}, "freq": 3600, "filter": { "from": 2011 },
+{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "cmd": {"22": "4412"}, "freq": 3600, "filter": { "from": 2011 }, "dbgfilter": { "to": 2013, "from": 2015 },
   "signals": [
     {"id": "5SERIES_OIL_LIFE", "path": "Engine", "fmt": { "len": 16, "max": 65535, "unit": "scalar" }, "name": "Oil life"}
   ]},
@@ -769,7 +769,7 @@
   "signals": [
     {"id": "5SERIES_SAVED_CAM_TGT_ANG", "path": "Engine", "fmt": { "len": 16, "max": 255, "min": -256, "div": 128, "sign": true, "unit": "degrees" }, "name": "Saved camshaft target angle, exhaust"}
   ]},
-{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "cmd": {"22": "4A9D"}, "freq": 3600, "filter": { "from": 2011 }, "dbgfilter": { "to": 2017, "years": [2019], "from": 2022 },
+{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "cmd": {"22": "4A9D"}, "freq": 3600, "filter": { "from": 2011 }, "dbgfilter": { "to": 2013, "years": [2015, 2016, 2017, 2019], "from": 2022 },
   "signals": [
     {"id": "5SERIES_MULTIPLICATIVE", "path": "Engine", "fmt": { "len": 16, "max": 2, "div": 32767, "unit": "scalar" }, "name": "Multiplicative mixture correction of mixture adaptation"}
   ]},
@@ -2353,7 +2353,7 @@
   "signals": [
     {"id": "5SERIES_NUM_RECOGNIZED_VVT", "path": "Engine", "fmt": { "len": 16, "max": 65535, "unit": "scalar" }, "name": "Number of recognized VVT position control error warnings, irreversible"}
   ]},
-{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "cmd": {"22": "58A5"}, "freq": 3600, "filter": { "from": 2011 }, "dbgfilter": { "to": 2017, "years": [2019], "from": 2022 },
+{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "cmd": {"22": "58A5"}, "freq": 3600, "filter": { "from": 2011 }, "dbgfilter": { "to": 2013, "years": [2015, 2016, 2017, 2019], "from": 2022 },
   "signals": [
     {"id": "5SERIES_NUM_DETECTED_VVT_POS_CTRL", "path": "Engine", "fmt": { "len": 16, "max": 65535, "unit": "scalar" }, "name": "Number of detected VVT position control error warnings, reversible"}
   ]},
@@ -2445,7 +2445,7 @@
   "signals": [
     {"id": "5SERIES_MISFIRE_CNT_TOTAL", "path": "Engine", "fmt": { "len": 16, "max": 65535, "unit": "scalar" }, "name": "Emission-relevant misfires, all cylinders"}
   ]},
-{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "cmd": {"22": "58DC"}, "freq": 3600, "filter": { "from": 2011 }, "dbgfilter": { "to": 2017, "years": [2019], "from": 2022 },
+{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "cmd": {"22": "58DC"}, "freq": 3600, "filter": { "from": 2011 }, "dbgfilter": { "to": 2013, "years": [2015, 2016, 2017, 2019], "from": 2022 },
   "signals": [
     {"id": "5SERIES_INTERVAL_CNT", "path": "Engine", "fmt": { "len": 16, "max": 65535, "unit": "scalar" }, "name": "Interval counter for emissions-related misfires"}
   ]},
@@ -2581,7 +2581,7 @@
   "signals": [
     {"id": "5SERIES_RPM_HIRES", "path": "Engine", "fmt": { "len": 16, "max": 16383, "min": -16384, "div": 2, "sign": true, "unit": "rpm" }, "name": "Engine speed, high resolution"}
   ]},
-{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "cmd": {"22": "592D"}, "freq": 3600, "filter": { "from": 2011 }, "dbgfilter": { "to": 2017, "years": [2019], "from": 2022 },
+{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "cmd": {"22": "592D"}, "freq": 3600, "filter": { "from": 2011 }, "dbgfilter": { "to": 2013, "years": [2015, 2016, 2017, 2019], "from": 2022 },
   "signals": [
     {"id": "5SERIES_CRANK_ANGULAR_OFFSET", "path": "Engine", "fmt": { "len": 16, "max": 719, "min": -720, "mul": 45, "div": 2048, "sign": true, "unit": "degrees" }, "name": "Crankshaft angular offset when starting the engine"}
   ]},
@@ -2617,11 +2617,11 @@
   "signals": [
     {"id": "5SERIES_GEAR_SENS_POS_Y_BETA", "path": "Transmission", "fmt": { "len": 32, "max": 214748364, "div": 20, "unit": "degrees" }, "name": "Gear sensor position, Y, beta direction"}
   ]},
-{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "cmd": {"22": "5945"}, "freq": 3600, "filter": { "from": 2011 }, "dbgfilter": { "to": 2017, "years": [2019], "from": 2022 },
+{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "cmd": {"22": "5945"}, "freq": 3600, "filter": { "from": 2011 }, "dbgfilter": { "to": 2013, "years": [2015, 2016, 2017, 2019], "from": 2022 },
   "signals": [
     {"id": "5SERIES_NUM_VVT_EMERGENCY", "path": "Engine", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Number of VVT emergency runs until replacement"}
   ]},
-{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "cmd": {"22": "5946"}, "freq": 3600, "filter": { "from": 2011 }, "dbgfilter": { "to": 2017, "years": [2019], "from": 2022 },
+{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "cmd": {"22": "5946"}, "freq": 3600, "filter": { "from": 2011 }, "dbgfilter": { "to": 2013, "years": [2015, 2016, 2017, 2019], "from": 2022 },
   "signals": [
     {"id": "5SERIES_NUM_VVT_EMERGENCY_RUNS", "path": "Engine", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Number of VVT emergency runs"}
   ]},

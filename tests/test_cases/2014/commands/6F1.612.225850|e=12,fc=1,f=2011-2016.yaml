@@ -4,5 +4,8 @@ test_cases:
     5SERIES_SIG_V_ECT_SENS: 0.8252
   response: 612F10562585000A9
 - expected_values:
+    5SERIES_SIG_V_ECT_SENS: 0.83984
+  response: 612F10562585000AC
+- expected_values:
     5SERIES_SIG_V_ECT_SENS: 1.79688
   response: 612F1056258500170

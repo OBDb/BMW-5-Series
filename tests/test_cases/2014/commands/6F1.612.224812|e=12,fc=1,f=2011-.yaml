@@ -3,3 +3,6 @@ test_cases:
 - expected_values:
     5SERIES_VEH_LATERAL_ACCEL: 0.08281
   response: 612F1056248120035
+- expected_values:
+    5SERIES_VEH_LATERAL_ACCEL: 0.14062
+  response: 612F105624812005A

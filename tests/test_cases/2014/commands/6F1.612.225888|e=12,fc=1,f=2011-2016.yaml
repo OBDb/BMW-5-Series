@@ -3,3 +3,6 @@ test_cases:
 - expected_values:
     5SERIES_V_KNOCK_CYL_4_SLAVE_8: 0.18692
   response: 612F1056258880992
+- expected_values:
+    5SERIES_V_KNOCK_CYL_4_SLAVE_8: 0.21714
+  response: 612F1056258880B1E
