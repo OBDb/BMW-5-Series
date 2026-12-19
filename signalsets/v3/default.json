@@ -333,7 +333,7 @@
   "signals": [
     {"id": "5SERIES_4436", "path": "Engine", "fmt": { "len": 16, "max": 6553.5, "div": 10, "nullmin": 0, "unit": "kilopascal" }, "name": "Absolute oil pressure"}
   ]},
-{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "dbg": true, "cmd": {"22": "4501"}, "freq": 3600, "filter": { "from": 2011, "to": 2016 },
+{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "cmd": {"22": "4501"}, "freq": 3600, "filter": { "from": 2011, "to": 2016 }, "dbgfilter": { "to": 2013, "from": 2015 },
   "signals": [
     {"id": "5SERIES_INTEGRATED_OFFSET", "path": "Engine", "fmt": { "len": 16, "max": 32.76, "min": -32.76, "div": 1000, "sign": true, "unit": "millimeters" }, "name": "Integrated offset stroke adaptation"}
   ]},
@@ -349,11 +349,11 @@
   "signals": [
     {"id": "5SERIES_EXH_CAM_POS", "path": "Engine", "fmt": { "len": 16, "max": 6553, "div": 10, "unit": "degrees" }, "name": "Exhaust camshaft position"}
   ]},
-{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "cmd": {"22": "450C"}, "freq": 3600, "filter": { "from": 2011 }, "dbgfilter": { "to": 2017, "years": [2019], "from": 2022 },
+{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "cmd": {"22": "450C"}, "freq": 3600, "filter": { "from": 2011 }, "dbgfilter": { "to": 2013, "years": [2015, 2016, 2017, 2019], "from": 2022 },
   "signals": [
     {"id": "5SERIES_CRANK_ADPT_INT_TAKES", "path": "Engine", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Crankshaft adaptation intake takes place"}
   ]},
-{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "cmd": {"22": "450D"}, "freq": 3600, "filter": { "from": 2011 }, "dbgfilter": { "to": 2017, "years": [2019], "from": 2022 },
+{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "cmd": {"22": "450D"}, "freq": 3600, "filter": { "from": 2011 }, "dbgfilter": { "to": 2013, "years": [2015, 2016, 2017, 2019], "from": 2022 },
   "signals": [
     {"id": "5SERIES_CRANK_ADPT_EXH_TAKES", "path": "Engine", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Crankshaft adaptation exhaust takes place"}
   ]},
@@ -369,7 +369,7 @@
   "signals": [
     {"id": "5SERIES_VARIABLE_VLV_TIM_OVERLOAD", "path": "Engine", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Variable valve timing overload, stuck actuator"}
   ]},
-{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "cmd": {"22": "4516"}, "freq": 3600, "filter": { "from": 2011 }, "dbgfilter": { "to": 2017, "years": [2019], "from": 2022 },
+{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "cmd": {"22": "4516"}, "freq": 3600, "filter": { "from": 2011 }, "dbgfilter": { "to": 2013, "years": [2015, 2016, 2017, 2019], "from": 2022 },
   "signals": [
     {"id": "5SERIES_VARIABLE_VLV_TIM_STOP", "path": "Engine", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Variable valve timing stop learning status"}
   ]},
@@ -537,7 +537,7 @@
   "signals": [
     {"id": "5SERIES_ELEC_WASTEGATE_2_TGT", "path": "Engine", "fmt": { "len": 16, "max": 31.99, "min": -32, "div": 1024, "sign": true, "unit": "millimeters" }, "name": "Electric wastegate 2 target position"}
   ]},
-{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "cmd": {"22": "4680"}, "freq": 3600, "filter": { "from": 2011 }, "dbgfilter": { "to": 2017, "years": [2019], "from": 2022 },
+{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "cmd": {"22": "4680"}, "freq": 3600, "filter": { "from": 2011 }, "dbgfilter": { "to": 2013, "years": [2015, 2016, 2017, 2019], "from": 2022 },
   "signals": [
     {"id": "5SERIES_IDLE_SPD_LEARNED", "path": "Engine", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Idle speed learned"}
   ]},
@@ -549,7 +549,7 @@
   "signals": [
     {"id": "5SERIES_GEARBOX_INPUT_SPD", "path": "Engine", "fmt": { "len": 16, "max": 9523, "mul": 2381, "div": 16384, "unit": "rpm" }, "name": "Gearbox input speed"}
   ]},
-{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "dbg": true, "cmd": {"22": "4702"}, "freq": 3600, "filter": { "from": 2011 },
+{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "cmd": {"22": "4702"}, "freq": 3600, "filter": { "from": 2011 }, "dbgfilter": { "to": 2013, "from": 2015 },
   "signals": [
     {"id": "5SERIES_OFFSET_CORRECTED_V", "path": "Engine", "fmt": { "len": 16, "max": 31.99, "div": 2048, "unit": "volts" }, "name": "Offset corrected probe voltage before catalyst, wide-range lambda probe"}
   ]},
@@ -561,7 +561,7 @@
   "signals": [
     {"id": "5SERIES_LAMBDA_TGT_LIM_BANK_2", "path": "Engine", "fmt": { "len": 16, "max": 15.99, "div": 4096, "unit": "scalar" }, "name": "Lambda target limit bank 2"}
   ]},
-{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "cmd": {"22": "4712"}, "freq": 3600, "filter": { "from": 2011 }, "dbgfilter": { "to": 2017, "years": [2019], "from": 2022 },
+{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "cmd": {"22": "4712"}, "freq": 3600, "filter": { "from": 2011 }, "dbgfilter": { "to": 2013, "years": [2015, 2016, 2017, 2019], "from": 2022 },
   "signals": [
     {"id": "5SERIES_NUM_DENSE_EVAP", "path": "Engine", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Number of dense EVAP systems recognized by diagnosis"}
   ]},
@@ -1905,7 +1905,7 @@
   "signals": [
     {"id": "5SERIES_OUTPUT_DUTY_TANK_VENTILATION_VLV", "path": "Engine", "fmt": { "len": 16, "max": 99.99, "mul": 25, "div": 16384, "unit": "percent" }, "name": "Output duty cycle for the tank ventilation valve"}
   ]},
-{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "cmd": {"22": "5800"}, "freq": 3600, "filter": { "from": 2011 }, "dbgfilter": { "to": 2017, "years": [2019], "from": 2022 },
+{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "cmd": {"22": "5800"}, "freq": 3600, "filter": { "from": 2011 }, "dbgfilter": { "to": 2013, "years": [2015, 2016, 2017, 2019], "from": 2022 },
   "signals": [
     {"id": "5SERIES_TIME_CNT_END_START", "path": "Engine", "fmt": { "len": 16, "max": 6553, "div": 10, "unit": "seconds" }, "name": "Time counter from end of start"}
   ]},
@@ -1913,7 +1913,7 @@
   "signals": [
     {"id": "5SERIES_ENG_T_LINEAR", "path": "Engine", "fmt": { "len": 8, "max": 143, "min": -48, "mul": 3, "div": 4, "add": -48, "unit": "celsius" }, "name": "Engine temperature, linear and converted"}
   ]},
-{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "cmd": {"22": "5807"}, "freq": 3600, "filter": { "from": 2011 }, "dbgfilter": { "to": 2017, "years": [2019], "from": 2022 },
+{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "cmd": {"22": "5807"}, "freq": 3600, "filter": { "from": 2011 }, "dbgfilter": { "to": 2013, "years": [2015, 2016, 2017, 2019], "from": 2022 },
   "signals": [
     {"id": "5SERIES_FACTOR_LAMBDA_CTRL_1", "path": "Engine", "fmt": { "len": 16, "max": 2, "div": 32767, "unit": "scalar" }, "name": "Factor from lambda control adaptation for bank 1"}
   ]},
@@ -2325,7 +2325,7 @@
   "signals": [
     {"id": "5SERIES_DUTY_ZERO_GEAR_SENS", "path": "Transmission", "fmt": { "len": 16, "max": 655, "div": 100, "unit": "percent" }, "name": "Duty cycle zero gear sensor"}
   ]},
-{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "cmd": {"22": "589D"}, "freq": 3600, "filter": { "from": 2011 }, "dbgfilter": { "to": 2017, "years": [2019], "from": 2022 },
+{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "cmd": {"22": "589D"}, "freq": 3600, "filter": { "from": 2011 }, "dbgfilter": { "to": 2013, "years": [2015, 2016, 2017, 2019], "from": 2022 },
   "signals": [
     {"id": "5SERIES_NUM_DETECTED_VVT_POS", "path": "Engine", "fmt": { "len": 16, "max": 65535, "unit": "scalar" }, "name": "Number of detected VVT position control errors"}
   ]},
@@ -2349,7 +2349,7 @@
   "signals": [
     {"id": "5SERIES_REL_ECCENTRIC_ANG_HI", "path": "Engine", "fmt": { "len": 16, "max": 3276, "min": -3276, "div": 10, "sign": true, "unit": "degrees" }, "name": "Relative eccentric angle at the upper mechanical stop"}
   ]},
-{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "cmd": {"22": "58A4"}, "freq": 3600, "filter": { "from": 2011 }, "dbgfilter": { "to": 2017, "years": [2019], "from": 2022 },
+{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "cmd": {"22": "58A4"}, "freq": 3600, "filter": { "from": 2011 }, "dbgfilter": { "to": 2013, "years": [2015, 2016, 2017, 2019], "from": 2022 },
   "signals": [
     {"id": "5SERIES_NUM_RECOGNIZED_VVT", "path": "Engine", "fmt": { "len": 16, "max": 65535, "unit": "scalar" }, "name": "Number of recognized VVT position control error warnings, irreversible"}
   ]},
@@ -2361,7 +2361,7 @@
   "signals": [
     {"id": "5SERIES_REL_ECCENTRIC_ANG", "path": "Engine", "fmt": { "len": 16, "max": 3276, "min": -3276, "div": 10, "sign": true, "unit": "degrees" }, "name": "Relative eccentric angle"}
   ]},
-{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "cmd": {"22": "58A7"}, "freq": 3600, "filter": { "from": 2011 }, "dbgfilter": { "to": 2017, "years": [2019], "from": 2022 },
+{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "cmd": {"22": "58A7"}, "freq": 3600, "filter": { "from": 2011 }, "dbgfilter": { "to": 2013, "years": [2015, 2016, 2017, 2019], "from": 2022 },
   "signals": [
     {"id": "5SERIES_SHUTDOWN_TIME_REL", "path": "Engine", "fmt": { "len": 16, "max": 65535, "unit": "minutes" }, "name": "Shutdown time from relative minute counter until engine start"}
   ]},
@@ -2521,7 +2521,7 @@
   "signals": [
     {"id": "5SERIES_VARIABLE_VLV_TIM_CURRENT", "path": "Engine", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Variable valve timing current"}
   ]},
-{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "cmd": {"22": "58FB"}, "freq": 3600, "filter": { "from": 2011 }, "dbgfilter": { "to": 2017, "years": [2019], "from": 2022 },
+{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "cmd": {"22": "58FB"}, "freq": 3600, "filter": { "from": 2011 }, "dbgfilter": { "to": 2013, "years": [2015, 2016, 2017, 2019], "from": 2022 },
   "signals": [
     {"id": "5SERIES_DELTA_PROBE_OFFSET", "path": "Engine", "fmt": { "len": 16, "max": 1, "min": -1, "div": 32767, "sign": true, "unit": "scalar" }, "name": "Delta probe offset master control"}
   ]},
