@@ -1,0 +1,5 @@
+command_id: 6F1.612.225844|e=12,fc=1,f=2011-
+test_cases:
+- expected_values:
+    5SERIES_GEN_1_CHIP_T: 54
+  response: 612F105625844021C
