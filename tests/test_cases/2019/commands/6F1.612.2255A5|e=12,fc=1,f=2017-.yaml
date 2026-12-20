@@ -1,0 +1,5 @@
+command_id: 6F1.612.2255A5|e=12,fc=1,f=2017-
+test_cases:
+- expected_values:
+    5SERIES_ROUGHLY_ESTIMATED_T: 59.36
+  response: 612F1056255A50CFD

@@ -1,0 +1,5 @@
+command_id: 6F1.612.22580E|e=12,fc=1,f=2011-
+test_cases:
+- expected_values:
+    5SERIES_FIRING_ANG_CYL_1: 6
+  response: 612F10462580E08
