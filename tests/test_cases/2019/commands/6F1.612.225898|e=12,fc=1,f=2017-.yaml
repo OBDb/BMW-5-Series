@@ -1,0 +1,11 @@
+command_id: 6F1.612.225898|e=12,fc=1,f=2017-
+test_cases:
+- expected_values:
+    5SERIES_MACHINE_TGT_V: 15.062
+  response: 612F1056258983AD6
+- expected_values:
+    5SERIES_MACHINE_TGT_V: 15.087
+  response: 612F1056258983AEF
+- expected_values:
+    5SERIES_MACHINE_TGT_V: 15.162
+  response: 612F1056258983B3A

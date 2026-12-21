@@ -1,0 +1,8 @@
+command_id: 6F1.612.2258DA|e=12,fc=1,f=2011-
+test_cases:
+- expected_values:
+    5SERIES_COORDINATED_TQ: 4.08783
+  response: 612F1056258DA0A77
+- expected_values:
+    5SERIES_COORDINATED_TQ: 4.20685
+  response: 612F1056258DA0AC5
