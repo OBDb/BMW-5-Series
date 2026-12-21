@@ -4,5 +4,5 @@ test_cases:
     5SERIES_ATF_TEMP: 10
   response: 618F10562DA12003A
 - expected_values:
-    5SERIES_ATF_TEMP: 82
-  response: 618F10562DA120082
+    5SERIES_ATF_TEMP: 96
+  response: 618F10562DA120090

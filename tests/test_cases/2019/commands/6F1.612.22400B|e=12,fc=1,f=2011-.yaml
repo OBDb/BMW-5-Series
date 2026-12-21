@@ -1,6 +1,12 @@
 command_id: 6F1.612.22400B|e=12,fc=1,f=2011-
 test_cases:
 - expected_values:
+    5SERIES_LAMBDA: 2
+  response: |-
+    612F1100F62400B00CE
+    612F12100CEFFD90094
+    612F122FFFF0008FFFF
+- expected_values:
     5SERIES_LAMBDA: 0.39
   response: |-
     612F1100F62400B00CF

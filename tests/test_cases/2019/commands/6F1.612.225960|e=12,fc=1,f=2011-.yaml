@@ -1,0 +1,8 @@
+command_id: 6F1.612.225960|e=12,fc=1,f=2011-
+test_cases:
+- expected_values:
+    5SERIES_INT_VLV_LIFT: 0.362
+  response: 612F105625960016A
+- expected_values:
+    5SERIES_INT_VLV_LIFT: 0.372
+  response: 612F1056259600174

@@ -3,3 +3,6 @@ test_cases:
 - expected_values:
     5SERIES_ET: 56.45
   response: 612F1056243000CE0
+- expected_values:
+    5SERIES_ET: 60.75
+  response: 612F1056243000D0B

@@ -1,0 +1,8 @@
+command_id: 6F1.612.2259AE|e=12,fc=1,f=2017-
+test_cases:
+- expected_values:
+    5SERIES_INTERNAL_RES_ENERGY: 3.624
+  response: 612F1056259AE0714
+- expected_values:
+    5SERIES_INTERNAL_RES_ENERGY: 3.632
+  response: 612F1056259AE0718
