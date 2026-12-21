@@ -477,7 +477,7 @@
   "signals": [
     {"id": "5SERIES_CURRENT_BAT_V", "path": "Engine", "fmt": { "len": 16, "max": 983, "mul": 3, "div": 200, "unit": "volts" }, "name": "Current battery voltage"}
   ]},
-{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "cmd": {"22": "460C"}, "freq": 5, "filter": { "from": 2011 }, "dbgfilter": { "to": 2013, "years": [2015, 2016, 2017], "from": 2020 },
+{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "cmd": {"22": "460C"}, "freq": 5, "filter": { "from": 2011 }, "dbgfilter": { "to": 2013, "years": [2015, 2016, 2017], "from": 2021 },
   "signals": [
     {"id": "5SERIES_BAT_V_RECORDED", "path": "Transmission", "fmt": { "len": 16, "max": 1539, "mul": 513, "div": 21845, "unit": "volts" }, "name": "Battery voltage recorded by the analog-to-digital converter"}
   ]},
@@ -625,11 +625,11 @@
   "signals": [
     {"id": "5SERIES_ESTIMATED_DIST_UNTIL", "path": "Engine", "fmt": { "len": 16, "max": 655350, "mul": 10, "unit": "kilometers" }, "name": "Estimated distance until the gasoline particulate filter is full of ash"}
   ]},
-{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "cmd": {"22": "4A00"}, "freq": 30, "filter": { "from": 2017 }, "dbgfilter": { "to": 2018, "from": 2020 },
+{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "cmd": {"22": "4A00"}, "freq": 30, "filter": { "from": 2017 }, "dbgfilter": { "to": 2018, "from": 2021 },
   "signals": [
     {"id": "5SERIES_AVG_DIST_CRITICAL", "path": "Engine", "fmt": { "len": 16, "max": 65535, "unit": "kilometers" }, "name": "Average distance between critical dual-mass flywheel faults"}
   ]},
-{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "cmd": {"22": "4A01"}, "freq": 1, "filter": { "from": 2017 }, "dbgfilter": { "to": 2018, "from": 2020 },
+{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "cmd": {"22": "4A01"}, "freq": 1, "filter": { "from": 2017 }, "dbgfilter": { "to": 2018, "from": 2021 },
   "signals": [
     {"id": "5SERIES_AVG_TIME_CRITICAL", "path": "Engine", "fmt": { "len": 16, "max": 655350, "mul": 10, "unit": "minutes" }, "name": "Average time between critical dual-mass flywheel faults"}
   ]},
@@ -817,7 +817,7 @@
   "signals": [
     {"id": "5SERIES_AIR_FLAP_HI_AIR_FLAP", "path": "Engine", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Air flap - upper air flap status"}
   ]},
-{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "cmd": {"22": "4AD3"}, "freq": 1, "filter": { "from": 2011 }, "dbgfilter": { "to": 2013, "years": [2015, 2016, 2017], "from": 2020 },
+{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "cmd": {"22": "4AD3"}, "freq": 1, "filter": { "from": 2011 }, "dbgfilter": { "to": 2013, "years": [2015, 2016, 2017], "from": 2021 },
   "signals": [
     {"id": "5SERIES_AIR_FLAP_LO_AIR_FLAP", "path": "Engine", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Air flap - lower air flap status"}
   ]},
@@ -1289,11 +1289,11 @@
   "signals": [
     {"id": "5SERIES_STAT_EMERGENCY", "path": "Engine", "fmt": { "len": 32, "max": 4294967295, "unit": "scalar" }, "name": "Status emergency running of the entire engine"}
   ]},
-{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "cmd": {"22": "5536"}, "freq": 1, "filter": { "from": 2017 }, "dbgfilter": { "to": 2020, "from": 2022 },
+{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "cmd": {"22": "5536"}, "freq": 1, "filter": { "from": 2017 }, "dbgfilter": { "to": 2019, "from": 2022 },
   "signals": [
     {"id": "5SERIES_STAT_CLU_K0", "path": "Transmission", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Status clutch K0"}
   ]},
-{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "cmd": {"22": "5537"}, "freq": 0.25, "filter": { "from": 2017 }, "dbgfilter": { "to": 2020, "from": 2022 },
+{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "cmd": {"22": "5537"}, "freq": 0.25, "filter": { "from": 2017 }, "dbgfilter": { "to": 2019, "from": 2022 },
   "signals": [
     {"id": "5SERIES_ELEC_MOTOR_SPD", "path": "Engine", "fmt": { "len": 16, "max": 27767, "min": -5000, "div": 2, "add": -5000, "unit": "scalar" }, "name": "Electric motor speed"}
   ]},
@@ -1565,7 +1565,7 @@
   "signals": [
     {"id": "5SERIES_STAT_BIT_WHETHER_INTELLIGENT", "path": "Engine", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Status bit whether intelligent alternator control medium is active"}
   ]},
-{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "cmd": {"22": "5655"}, "freq": 1, "filter": { "from": 2017 }, "dbgfilter": { "to": 2017, "from": 2020 },
+{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "cmd": {"22": "5655"}, "freq": 1, "filter": { "from": 2017 }, "dbgfilter": { "to": 2017, "from": 2021 },
   "signals": [
     {"id": "5SERIES_DEFAULT_GEN_TGT_V", "path": "Engine", "fmt": { "len": 16, "max": 6553, "div": 10, "unit": "volts" }, "name": "Default generator target voltage, output value"}
   ]},
@@ -1665,7 +1665,7 @@
   "signals": [
     {"id": "5SERIES_ADAPTED_CRANKCASE_P", "path": "Engine", "fmt": { "len": 16, "max": 32.76, "min": -32.76, "div": 1000, "sign": true, "unit": "kilopascal" }, "name": "Adapted crankcase ventilation pressure"}
   ]},
-{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "cmd": {"22": "56E1"}, "freq": 1, "filter": { "from": 2017 }, "dbgfilter": { "to": 2017, "from": 2020 },
+{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "cmd": {"22": "56E1"}, "freq": 1, "filter": { "from": 2017 }, "dbgfilter": { "to": 2017, "from": 2021 },
   "signals": [
     {"id": "5SERIES_OUTPUT_DUTY_CONTROLLER", "path": "Engine", "fmt": { "len": 16, "max": 327, "min": -327, "div": 100, "sign": true, "unit": "scalar" }, "name": "Output duty cycle for the controller, 56E1"}
   ]},
@@ -1793,7 +1793,7 @@
   "signals": [
     {"id": "5SERIES_ELEC_FAN_TGT_SPD", "path": "Engine", "fmt": { "len": 8, "max": 99.6, "mul": 25, "div": 64, "unit": "percent" }, "name": "Electric fan target speed from heat management"}
   ]},
-{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "cmd": {"22": "578C"}, "freq": 5, "filter": { "from": 2017 }, "dbgfilter": { "to": 2017, "from": 2020 },
+{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "cmd": {"22": "578C"}, "freq": 5, "filter": { "from": 2017 }, "dbgfilter": { "to": 2017, "from": 2021 },
   "signals": [
     {"id": "5SERIES_RAW_T_IAT_SENS_3", "path": "Engine", "fmt": { "len": 16, "max": 3003, "min": -3549, "div": 10, "add": -273.14, "sign": true, "unit": "celsius" }, "name": "Raw temperature of intake air temperature sensor 3"}
   ]},
@@ -2049,7 +2049,7 @@
   "signals": [
     {"id": "5SERIES_CAT_T", "path": "Engine", "fmt": { "len": 16, "max": 6280, "min": -273.15, "div": 10, "add": -273.15, "nullmin": -273.15, "unit": "celsius" }, "name": "Catalyst temperature"}
   ]},
-{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "cmd": {"22": "5830"}, "freq": 1, "filter": { "from": 2011 }, "dbgfilter": { "to": 2013, "years": [2015, 2016, 2017], "from": 2020 },
+{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "cmd": {"22": "5830"}, "freq": 1, "filter": { "from": 2011 }, "dbgfilter": { "to": 2013, "years": [2015, 2016, 2017], "from": 2021 },
   "signals": [
     {"id": "5SERIES_DYNAMIC_WIDE_RANGE", "path": "Engine", "fmt": { "len": 16, "max": 15.99, "div": 4096, "unit": "scalar" }, "name": "Dynamic value of the wide-range lambda sensor"}
   ]},
@@ -2069,7 +2069,7 @@
   "signals": [
     {"id": "5SERIES_TGT_RAIL_P_CTRL", "path": "Engine", "fmt": { "len": 16, "max": 327, "div": 200, "unit": "bars" }, "name": "Target rail pressure control"}
   ]},
-{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "cmd": {"22": "5838"}, "freq": 0.25, "filter": { "from": 2011 }, "dbgfilter": { "to": 2013, "years": [2015, 2016, 2017], "from": 2020 },
+{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "cmd": {"22": "5838"}, "freq": 0.25, "filter": { "from": 2011 }, "dbgfilter": { "to": 2013, "years": [2015, 2016, 2017], "from": 2021 },
   "signals": [
     {"id": "5SERIES_REL_TQ_MIS_DETECTION", "path": "Engine", "fmt": { "len": 8, "max": 99.6, "mul": 25, "div": 64, "unit": "percent" }, "name": "Relative torque for misfire detection"}
   ]},
@@ -2081,7 +2081,7 @@
   "signals": [
     {"id": "5SERIES_FUEL_TANK2", "path": "Engine", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Fuel tank level #2"}
   ]},
-{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "cmd": {"22": "583C"}, "freq": 5, "filter": { "from": 2017 }, "dbgfilter": { "to": 2017, "from": 2020 },
+{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "cmd": {"22": "583C"}, "freq": 5, "filter": { "from": 2017 }, "dbgfilter": { "to": 2017, "from": 2021 },
   "signals": [
     {"id": "5SERIES_BAT_V_RECORDED_ANALOG", "path": "Transmission", "fmt": { "len": 8, "max": 24.02, "mul": 471, "div": 5000, "unit": "volts" }, "name": "Battery voltage recorded by the analog-to-digital converter"}
   ]},
@@ -2177,7 +2177,7 @@
   "signals": [
     {"id": "5SERIES_VEH_DIST_VIA_CAN", "path": "Engine", "fmt": { "len": 16, "max": 655350, "mul": 10, "unit": "kilometers" }, "name": "Vehicle distance via CAN"}
   ]},
-{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "cmd": {"22": "5868"}, "freq": 1, "filter": { "from": 2011 }, "dbgfilter": { "to": 2013, "years": [2015, 2016, 2017], "from": 2020 },
+{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "cmd": {"22": "5868"}, "freq": 1, "filter": { "from": 2011 }, "dbgfilter": { "to": 2013, "years": [2015, 2016, 2017], "from": 2021 },
   "signals": [
     {"id": "5SERIES_STAT_STAND_CONSUMER_1", "path": "Engine", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Status stand consumer registered part 1"}
   ]},
@@ -2545,7 +2545,7 @@
   "signals": [
     {"id": "5SERIES_MIN_FROZEN_SUP_V", "path": "Engine", "fmt": { "len": 8, "max": 25.5, "div": 10, "unit": "volts" }, "name": "Minimum frozen supply voltage"}
   ]},
-{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "cmd": {"22": "590F"}, "freq": 1, "filter": { "from": 2017 }, "dbgfilter": { "to": 2018, "from": 2020 },
+{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "cmd": {"22": "590F"}, "freq": 1, "filter": { "from": 2017 }, "dbgfilter": { "to": 2018, "from": 2021 },
   "signals": [
     {"id": "5SERIES_STAT_FAULT_MEMORY", "path": "Engine", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Status of fault memory entry without critical dual-mass flywheel fault"}
   ]},

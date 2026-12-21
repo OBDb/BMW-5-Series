@@ -1,0 +1,8 @@
+command_id: 6F1.612.22578C|e=12,fc=1,f=2017-
+test_cases:
+- expected_values:
+    5SERIES_RAW_T_IAT_SENS_3: 8.26
+  response: 612F10562578C0AFE
+- expected_values:
+    5SERIES_RAW_T_IAT_SENS_3: 15.06
+  response: 612F10562578C0B42
