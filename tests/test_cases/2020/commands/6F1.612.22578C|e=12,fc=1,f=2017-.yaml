@@ -4,5 +4,8 @@ test_cases:
     5SERIES_RAW_T_IAT_SENS_3: 8.26
   response: 612F10562578C0AFE
 - expected_values:
+    5SERIES_RAW_T_IAT_SENS_3: 11.06
+  response: 612F10562578C0B1A
+- expected_values:
     5SERIES_RAW_T_IAT_SENS_3: 15.06
   response: 612F10562578C0B42
