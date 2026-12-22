@@ -4,5 +4,8 @@ test_cases:
     5SERIES_ELEC_MOTOR_SPD: 0
   response: 612F1056255372710
 - expected_values:
+    5SERIES_ELEC_MOTOR_SPD: 421.5
+  response: 612F1056255372A5B
+- expected_values:
     5SERIES_ELEC_MOTOR_SPD: 1884.5
   response: 612F10562553735C9
