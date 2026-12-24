@@ -1,6 +1,9 @@
 command_id: 6F1.612.224408|e=12,fc=1,f=-2018
 test_cases:
 - expected_values:
+    5SERIES_EOT_DME: 337
+  response: 612F1056244080D2A
+- expected_values:
     5SERIES_EOT_DME: 368.7
   response: 612F1056244080E67
 - expected_values:

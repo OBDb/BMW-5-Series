@@ -4,5 +4,8 @@ test_cases:
     5SERIES_EOT_6F1: 32
   response: 612F1056244020040
 - expected_values:
+    5SERIES_EOT_6F1: 79
+  response: 612F105624402009E
+- expected_values:
     5SERIES_EOT_6F1: 104
   response: 612F10562440200D0
