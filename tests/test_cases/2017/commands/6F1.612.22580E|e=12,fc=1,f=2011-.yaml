@@ -1,0 +1,17 @@
+command_id: 6F1.612.22580E|e=12,fc=1,f=2011-
+test_cases:
+- expected_values:
+    5SERIES_FIRING_ANG_CYL_1: 1.5
+  response: 612F10462580E02
+- expected_values:
+    5SERIES_FIRING_ANG_CYL_1: 4.5
+  response: 612F10462580E06
+- expected_values:
+    5SERIES_FIRING_ANG_CYL_1: 14.25
+  response: 612F10462580E13
+- expected_values:
+    5SERIES_FIRING_ANG_CYL_1: 21.75
+  response: 612F10462580E1D
+- expected_values:
+    5SERIES_FIRING_ANG_CYL_1: -19.5
+  response: 612F10462580EE6

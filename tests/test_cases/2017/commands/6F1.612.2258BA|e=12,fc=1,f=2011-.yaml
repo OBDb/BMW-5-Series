@@ -1,0 +1,17 @@
+command_id: 6F1.612.2258BA|e=12,fc=1,f=2011-
+test_cases:
+- expected_values:
+    5SERIES_CRANK_TQ: 58.5
+  response: 612F1056258BA0249
+- expected_values:
+    5SERIES_CRANK_TQ: 91.1
+  response: 612F1056258BA038F
+- expected_values:
+    5SERIES_CRANK_TQ: 98.5
+  response: 612F1056258BA03D9
+- expected_values:
+    5SERIES_CRANK_TQ: 126.1
+  response: 612F1056258BA04ED
+- expected_values:
+    5SERIES_CRANK_TQ: 127.5
+  response: 612F1056258BA04FB

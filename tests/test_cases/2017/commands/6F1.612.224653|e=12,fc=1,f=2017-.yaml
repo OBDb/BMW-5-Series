@@ -1,5 +1,17 @@
 command_id: 6F1.612.224653|e=12,fc=1,f=2017-
 test_cases:
 - expected_values:
+    5SERIES_SENS_V_ELEC: 0.7251
+  response: 612F1056246530252
+- expected_values:
     5SERIES_SENS_V_ELEC: 4.1272
   response: 612F1056246530D35
+- expected_values:
+    5SERIES_SENS_V_ELEC: 4.12964
+  response: 612F1056246530D37
+- expected_values:
+    5SERIES_SENS_V_ELEC: 4.1394
+  response: 612F1056246530D3F
+- expected_values:
+    5SERIES_SENS_V_ELEC: 4.14307
+  response: 612F1056246530D42

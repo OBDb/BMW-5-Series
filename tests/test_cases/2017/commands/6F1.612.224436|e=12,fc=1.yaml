@@ -3,3 +3,18 @@ test_cases:
 - expected_values:
     5SERIES_4436: 260.9
   response: 612F1056244360A31
+- expected_values:
+    5SERIES_4436: 266.8
+  response: 612F1056244360A6C
+- expected_values:
+    5SERIES_4436: 268.1
+  response: 612F1056244360A79
+- expected_values:
+    5SERIES_4436: 271.4
+  response: 612F1056244360A9A
+- expected_values:
+    5SERIES_4436: 285.8
+  response: 612F1056244360B2A
+- expected_values:
+    5SERIES_4436: 340.8
+  response: 612F1056244360D50

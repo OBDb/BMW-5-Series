@@ -1,0 +1,17 @@
+command_id: 6F1.612.2255A5|e=12,fc=1,f=2017-
+test_cases:
+- expected_values:
+    5SERIES_ROUGHLY_ESTIMATED_T: 45.66
+  response: 612F1056255A50C74
+- expected_values:
+    5SERIES_ROUGHLY_ESTIMATED_T: 108.86
+  response: 612F1056255A50EEC
+- expected_values:
+    5SERIES_ROUGHLY_ESTIMATED_T: 109.16
+  response: 612F1056255A50EEF
+- expected_values:
+    5SERIES_ROUGHLY_ESTIMATED_T: 109.36
+  response: 612F1056255A50EF1
+- expected_values:
+    5SERIES_ROUGHLY_ESTIMATED_T: 111.06
+  response: 612F1056255A50F02

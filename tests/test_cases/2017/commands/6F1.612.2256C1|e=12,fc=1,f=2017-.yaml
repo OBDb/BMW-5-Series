@@ -1,0 +1,17 @@
+command_id: 6F1.612.2256C1|e=12,fc=1,f=2017-
+test_cases:
+- expected_values:
+    5SERIES_TGT_RAIL_P_CTRL_56C1: 101.1
+  response: 612F1056256C113BF
+- expected_values:
+    5SERIES_TGT_RAIL_P_CTRL_56C1: 135.08
+  response: 612F1056256C11A62
+- expected_values:
+    5SERIES_TGT_RAIL_P_CTRL_56C1: 135.46
+  response: 612F1056256C11A75
+- expected_values:
+    5SERIES_TGT_RAIL_P_CTRL_56C1: 144.08
+  response: 612F1056256C11C24
+- expected_values:
+    5SERIES_TGT_RAIL_P_CTRL_56C1: 181.4
+  response: 612F1056256C1236E

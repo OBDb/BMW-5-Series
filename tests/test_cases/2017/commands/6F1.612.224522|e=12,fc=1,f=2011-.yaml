@@ -1,5 +1,20 @@
 command_id: 6F1.612.224522|e=12,fc=1,f=2011-
 test_cases:
 - expected_values:
+    5SERIES_HOMOGENEOUS_FUEL_TGT_0: 0
+  response: 612F1056245220000
+- expected_values:
+    5SERIES_HOMOGENEOUS_FUEL_TGT_0: 5.31904
+  response: 612F10562452200FB
+- expected_values:
     5SERIES_HOMOGENEOUS_FUEL_TGT_0: 8.28584
   response: 612F1056245220187
+- expected_values:
+    5SERIES_HOMOGENEOUS_FUEL_TGT_0: 11.63408
+  response: 612F1056245220225
+- expected_values:
+    5SERIES_HOMOGENEOUS_FUEL_TGT_0: 14.09229
+  response: 612F1056245220299
+- expected_values:
+    5SERIES_HOMOGENEOUS_FUEL_TGT_0: 22.78076
+  response: 612F1056245220433

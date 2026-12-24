@@ -1,5 +1,20 @@
 command_id: 6F1.612.224521|e=12,fc=1,f=2011-
 test_cases:
 - expected_values:
+    5SERIES_FUEL_MASS_FLOW: 1
+  response: 612F105624521000A
+- expected_values:
     5SERIES_FUEL_MASS_FLOW: 1.1
   response: 612F105624521000B
+- expected_values:
+    5SERIES_FUEL_MASS_FLOW: 1.3
+  response: 612F105624521000D
+- expected_values:
+    5SERIES_FUEL_MASS_FLOW: 2.1
+  response: 612F1056245210015
+- expected_values:
+    5SERIES_FUEL_MASS_FLOW: 2.7
+  response: 612F105624521001B
+- expected_values:
+    5SERIES_FUEL_MASS_FLOW: 6.1
+  response: 612F105624521003D

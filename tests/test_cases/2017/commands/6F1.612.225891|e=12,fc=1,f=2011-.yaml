@@ -1,0 +1,17 @@
+command_id: 6F1.612.225891|e=12,fc=1,f=2011-
+test_cases:
+- expected_values:
+    5SERIES_CLU_MOTOR_TQ_ACT: 22.5
+  response: 612F105625891002D
+- expected_values:
+    5SERIES_CLU_MOTOR_TQ_ACT: 78.5
+  response: 612F105625891009D
+- expected_values:
+    5SERIES_CLU_MOTOR_TQ_ACT: 93.5
+  response: 612F10562589100BB
+- expected_values:
+    5SERIES_CLU_MOTOR_TQ_ACT: 113.5
+  response: 612F10562589100E3
+- expected_values:
+    5SERIES_CLU_MOTOR_TQ_ACT: -22
+  response: 612F105625891FFD4

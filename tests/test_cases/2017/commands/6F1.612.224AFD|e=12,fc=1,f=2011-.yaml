@@ -1,0 +1,11 @@
+command_id: 6F1.612.224AFD|e=12,fc=1,f=2011-
+test_cases:
+- expected_values:
+    5SERIES_AAT_30_DEGREES_39: 50.27008
+  response: 612F105624AFD80B1
+- expected_values:
+    5SERIES_AAT_30_DEGREES_39: 50.27161
+  response: 612F105624AFD80B2
+- expected_values:
+    5SERIES_AAT_30_DEGREES_39: 50.27313
+  response: 612F105624AFD80B3

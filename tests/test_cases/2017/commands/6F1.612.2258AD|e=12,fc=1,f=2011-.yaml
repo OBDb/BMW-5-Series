@@ -1,0 +1,17 @@
+command_id: 6F1.612.2258AD|e=12,fc=1,f=2011-
+test_cases:
+- expected_values:
+    5SERIES_OXYGEN_STORAGE_CAP: 25
+  response: 612F1056258AD00FA
+- expected_values:
+    5SERIES_OXYGEN_STORAGE_CAP: 29.9
+  response: 612F1056258AD012B
+- expected_values:
+    5SERIES_OXYGEN_STORAGE_CAP: 52.5
+  response: 612F1056258AD020D
+- expected_values:
+    5SERIES_OXYGEN_STORAGE_CAP: 57.9
+  response: 612F1056258AD0243
+- expected_values:
+    5SERIES_OXYGEN_STORAGE_CAP: 59.4
+  response: 612F1056258AD0252

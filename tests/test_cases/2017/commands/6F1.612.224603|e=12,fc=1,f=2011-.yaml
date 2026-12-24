@@ -3,3 +3,18 @@ test_cases:
 - expected_values:
     5SERIES_INLET_VLV_LIFT_TGT: 0.534
   response: 612F1056246030216
+- expected_values:
+    5SERIES_INLET_VLV_LIFT_TGT: 0.546
+  response: 612F1056246030222
+- expected_values:
+    5SERIES_INLET_VLV_LIFT_TGT: 0.584
+  response: 612F1056246030248
+- expected_values:
+    5SERIES_INLET_VLV_LIFT_TGT: 0.964
+  response: 612F10562460303C4
+- expected_values:
+    5SERIES_INLET_VLV_LIFT_TGT: 2.117
+  response: 612F1056246030845
+- expected_values:
+    5SERIES_INLET_VLV_LIFT_TGT: 4.78
+  response: 612F10562460312AC

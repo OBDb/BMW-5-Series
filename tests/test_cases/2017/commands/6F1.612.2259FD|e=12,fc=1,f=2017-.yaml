@@ -1,0 +1,14 @@
+command_id: 6F1.612.2259FD|e=12,fc=1,f=2017-
+test_cases:
+- expected_values:
+    5SERIES_TGT_IGN_ANG_TQ: 0.75
+  response: 612F1046259FD01
+- expected_values:
+    5SERIES_TGT_IGN_ANG_TQ: 12
+  response: 612F1046259FD10
+- expected_values:
+    5SERIES_TGT_IGN_ANG_TQ: 18
+  response: 612F1046259FD18
+- expected_values:
+    5SERIES_TGT_IGN_ANG_TQ: 24.75
+  response: 612F1046259FD21
