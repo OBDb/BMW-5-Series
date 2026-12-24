@@ -13,6 +13,9 @@ test_cases:
     5SERIES_INT_CAM_TIM_TGT_ANG: -26.5
   response: 612F105624505F2C0
 - expected_values:
+    5SERIES_INT_CAM_TIM_TGT_ANG: -25.70312
+  response: 612F105624505F326
+- expected_values:
     5SERIES_INT_CAM_TIM_TGT_ANG: -11.30469
   response: 612F105624505FA59
 - expected_values:

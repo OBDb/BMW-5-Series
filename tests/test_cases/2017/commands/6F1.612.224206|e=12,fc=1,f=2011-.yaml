@@ -10,6 +10,9 @@ test_cases:
     5SERIES_MASS_FLOW_THROUGH_1: 15.4375
   response: 612F10562420601EE
 - expected_values:
+    5SERIES_MASS_FLOW_THROUGH_1: 15.65625
+  response: 612F10562420601F5
+- expected_values:
     5SERIES_MASS_FLOW_THROUGH_1: 16.1875
   response: 612F1056242060206
 - expected_values:

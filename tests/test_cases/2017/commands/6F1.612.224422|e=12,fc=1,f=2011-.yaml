@@ -18,3 +18,6 @@ test_cases:
 - expected_values:
     5SERIES_OIL_P_REGULATOR_I: -0.25413
   response: 612F105624422DF79
+- expected_values:
+    5SERIES_OIL_P_REGULATOR_I: -0.07425
+  response: 612F105624422F67F

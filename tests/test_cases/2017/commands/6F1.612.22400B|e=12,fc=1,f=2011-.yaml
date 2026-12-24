@@ -9,6 +9,12 @@ test_cases:
 - expected_values:
     5SERIES_LAMBDA: 0.39
   response: |-
+    612F1100F62400B00DC
+    612F12100E000270092
+    612F122FFFF0008FFFF
+- expected_values:
+    5SERIES_LAMBDA: 0.39
+  response: |-
     612F1100F62400B01FB
     612F12101FD0027008E
     612F122FFFF0008FFFF
