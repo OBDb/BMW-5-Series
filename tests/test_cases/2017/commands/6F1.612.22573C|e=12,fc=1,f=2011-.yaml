@@ -1,0 +1,14 @@
+command_id: 6F1.612.22573C|e=12,fc=1,f=2011-
+test_cases:
+- expected_values:
+    5SERIES_DIFF_P_BEFORE: 0
+  response: 612F10562573C0000
+- expected_values:
+    5SERIES_DIFF_P_BEFORE: 1.375
+  response: 612F10562573C00B0
+- expected_values:
+    5SERIES_DIFF_P_BEFORE: 1.46094
+  response: 612F10562573C00BB
+- expected_values:
+    5SERIES_DIFF_P_BEFORE: -0.54688
+  response: 612F10562573CFFBA

@@ -1,0 +1,17 @@
+command_id: 6F1.612.225813|e=12,fc=1,f=2011-
+test_cases:
+- expected_values:
+    5SERIES_LOAD: 11.25
+  response: 612F1046258130F
+- expected_values:
+    5SERIES_LOAD: 27
+  response: 612F10462581324
+- expected_values:
+    5SERIES_LOAD: 38.25
+  response: 612F10462581333
+- expected_values:
+    5SERIES_LOAD: 45.75
+  response: 612F1046258133D
+- expected_values:
+    5SERIES_LOAD: 47.25
+  response: 612F1046258133F

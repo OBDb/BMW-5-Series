@@ -1,0 +1,17 @@
+command_id: 6F1.612.225829|e=12,fc=1,f=2011-
+test_cases:
+- expected_values:
+    5SERIES_NORM_HEATING_OUTPUT: 1.02
+  response: 612F10462582966
+- expected_values:
+    5SERIES_NORM_HEATING_OUTPUT: 1.05
+  response: 612F10462582969
+- expected_values:
+    5SERIES_NORM_HEATING_OUTPUT: 1.12
+  response: 612F10462582970
+- expected_values:
+    5SERIES_NORM_HEATING_OUTPUT: 1.17
+  response: 612F10462582975
+- expected_values:
+    5SERIES_NORM_HEATING_OUTPUT: 1.26
+  response: 612F1046258297E

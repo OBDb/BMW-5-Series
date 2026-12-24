@@ -1,0 +1,17 @@
+command_id: 6F1.612.22586A|e=12,fc=1
+test_cases:
+- expected_values:
+    5SERIES_BATTERY_V: 14.32
+  response: 612F10562586A02CC
+- expected_values:
+    5SERIES_BATTERY_V: 14.36
+  response: 612F10562586A02CE
+- expected_values:
+    5SERIES_BATTERY_V: 14.4
+  response: 612F10562586A02D0
+- expected_values:
+    5SERIES_BATTERY_V: 14.54
+  response: 612F10562586A02D7
+- expected_values:
+    5SERIES_BATTERY_V: 14.62
+  response: 612F10562586A02DB

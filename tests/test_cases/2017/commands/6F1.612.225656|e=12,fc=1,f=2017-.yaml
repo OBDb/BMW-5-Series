@@ -1,0 +1,14 @@
+command_id: 6F1.612.225656|e=12,fc=1,f=2017-
+test_cases:
+- expected_values:
+    5SERIES_FUEL_VOLUME_FLOW: 0
+  response: 612F1056256560000
+- expected_values:
+    5SERIES_FUEL_VOLUME_FLOW: 0.59004
+  response: 612F10562565601EF
+- expected_values:
+    5SERIES_FUEL_VOLUME_FLOW: 1.01797
+  response: 612F1056256560356
+- expected_values:
+    5SERIES_FUEL_VOLUME_FLOW: 2.2493
+  response: 612F105625656075F

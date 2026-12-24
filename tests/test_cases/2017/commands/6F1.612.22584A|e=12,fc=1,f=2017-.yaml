@@ -1,0 +1,14 @@
+command_id: 6F1.612.22584A|e=12,fc=1,f=2017-
+test_cases:
+- expected_values:
+    5SERIES_CURRENT_STAT_ELEC: 16774
+  response: 612F10562584A4186
+- expected_values:
+    5SERIES_CURRENT_STAT_ELEC: 17542
+  response: 612F10562584A4486
+- expected_values:
+    5SERIES_CURRENT_STAT_ELEC: 17798
+  response: 612F10562584A4586
+- expected_values:
+    5SERIES_CURRENT_STAT_ELEC: 19750
+  response: 612F10562584A4D26

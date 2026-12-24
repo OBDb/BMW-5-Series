@@ -1,0 +1,17 @@
+command_id: 6F1.612.225532|e=12,fc=1,f=2017-
+test_cases:
+- expected_values:
+    5SERIES_LINEAR_ACCEL: 0.016
+  response: 612F1056255320010
+- expected_values:
+    5SERIES_LINEAR_ACCEL: 0.068
+  response: 612F1056255320044
+- expected_values:
+    5SERIES_LINEAR_ACCEL: -0.392
+  response: 612F105625532FE78
+- expected_values:
+    5SERIES_LINEAR_ACCEL: -0.078
+  response: 612F105625532FFB2
+- expected_values:
+    5SERIES_LINEAR_ACCEL: -0.056
+  response: 612F105625532FFC8

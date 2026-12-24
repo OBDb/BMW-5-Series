@@ -1,0 +1,11 @@
+command_id: 6F1.612.2257AE|e=12,fc=1,f=2011-
+test_cases:
+- expected_values:
+    5SERIES_TGT_SPD_ELEC_FAN: 5.07812
+  response: 612F1056257AE0D00
+- expected_values:
+    5SERIES_TGT_SPD_ELEC_FAN: 5.85938
+  response: 612F1056257AE0F00
+- expected_values:
+    5SERIES_TGT_SPD_ELEC_FAN: 19.92188
+  response: 612F1056257AE3300

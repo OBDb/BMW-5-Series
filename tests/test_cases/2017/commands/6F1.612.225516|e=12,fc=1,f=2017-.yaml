@@ -1,0 +1,8 @@
+command_id: 6F1.612.225516|e=12,fc=1,f=2017-
+test_cases:
+- expected_values:
+    5SERIES_MAX_ENG_T_REACHED: 108.56
+  response: 612F1056255160EE9
+- expected_values:
+    5SERIES_MAX_ENG_T_REACHED: 112.56
+  response: 612F1056255160F11

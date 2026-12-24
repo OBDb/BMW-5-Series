@@ -1,0 +1,8 @@
+command_id: 6F1.612.2256AE|e=12,fc=1,f=2017-
+test_cases:
+- expected_values:
+    5SERIES_LITHIUM_ION_STARTER_V: 14.312
+  response: 612F1056256AE37E8
+- expected_values:
+    5SERIES_LITHIUM_ION_STARTER_V: 14.325
+  response: 612F1056256AE37F5

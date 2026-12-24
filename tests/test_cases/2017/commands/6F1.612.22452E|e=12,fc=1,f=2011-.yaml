@@ -1,5 +1,20 @@
 command_id: 6F1.612.22452E|e=12,fc=1,f=2011-
 test_cases:
 - expected_values:
+    5SERIES_ACT_INT_SPREAD: 57.6
+  response: 612F10562452E0240
+- expected_values:
+    5SERIES_ACT_INT_SPREAD: 61
+  response: 612F10562452E0262
+- expected_values:
+    5SERIES_ACT_INT_SPREAD: 83.4
+  response: 612F10562452E0342
+- expected_values:
     5SERIES_ACT_INT_SPREAD: 95.7
   response: 612F10562452E03BD
+- expected_values:
+    5SERIES_ACT_INT_SPREAD: 107.8
+  response: 612F10562452E0436
+- expected_values:
+    5SERIES_ACT_INT_SPREAD: 119.1
+  response: 612F10562452E04A7

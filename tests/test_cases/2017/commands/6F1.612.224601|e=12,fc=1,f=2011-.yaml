@@ -3,3 +3,18 @@ test_cases:
 - expected_values:
     5SERIES_THROTTLE_VLV_ANG_TGT: 6.00433
   response: 612F1056246010F5F
+- expected_values:
+    5SERIES_THROTTLE_VLV_ANG_TGT: 6.32172
+  response: 612F105624601102F
+- expected_values:
+    5SERIES_THROTTLE_VLV_ANG_TGT: 7.17621
+  response: 612F105624601125F
+- expected_values:
+    5SERIES_THROTTLE_VLV_ANG_TGT: 9.56879
+  response: 612F105624601187F
+- expected_values:
+    5SERIES_THROTTLE_VLV_ANG_TGT: 10.52094
+  response: 612F1056246011AEF
+- expected_values:
+    5SERIES_THROTTLE_VLV_ANG_TGT: 14.30511
+  response: 612F105624601249F

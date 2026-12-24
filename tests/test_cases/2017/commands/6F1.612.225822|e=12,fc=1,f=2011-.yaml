@@ -1,0 +1,11 @@
+command_id: 6F1.612.225822|e=12,fc=1,f=2011-
+test_cases:
+- expected_values:
+    5SERIES_OIL_T: 95
+  response: 612F1046258229B
+- expected_values:
+    5SERIES_OIL_T: 96
+  response: 612F1046258229C
+- expected_values:
+    5SERIES_OIL_T: 97
+  response: 612F1046258229D

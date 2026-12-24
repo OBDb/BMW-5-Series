@@ -3,3 +3,12 @@ test_cases:
 - expected_values:
     5SERIES_EFFECTIVE_ENG_POWER: 0
   response: 612F1056245200000
+- expected_values:
+    5SERIES_EFFECTIVE_ENG_POWER: 1.51062
+  response: 612F1056245200063
+- expected_values:
+    5SERIES_EFFECTIVE_ENG_POWER: 6.68335
+  response: 612F10562452001B6
+- expected_values:
+    5SERIES_EFFECTIVE_ENG_POWER: 21.19446
+  response: 612F105624520056D

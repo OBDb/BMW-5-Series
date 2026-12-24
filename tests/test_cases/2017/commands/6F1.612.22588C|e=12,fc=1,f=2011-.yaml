@@ -1,0 +1,17 @@
+command_id: 6F1.612.22588C|e=12,fc=1,f=2011-
+test_cases:
+- expected_values:
+    5SERIES_CERAMIC_T_WIDE_RANGE: 784.63126
+  response: 612F10562588CB04C
+- expected_values:
+    5SERIES_CERAMIC_T_WIDE_RANGE: 784.67813
+  response: 612F10562588CB04E
+- expected_values:
+    5SERIES_CERAMIC_T_WIDE_RANGE: 785.19376
+  response: 612F10562588CB064
+- expected_values:
+    5SERIES_CERAMIC_T_WIDE_RANGE: 785.24063
+  response: 612F10562588CB066
+- expected_values:
+    5SERIES_CERAMIC_T_WIDE_RANGE: 785.63907
+  response: 612F10562588CB077

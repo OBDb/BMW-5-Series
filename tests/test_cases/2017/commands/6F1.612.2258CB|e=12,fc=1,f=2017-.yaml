@@ -1,0 +1,14 @@
+command_id: 6F1.612.2258CB|e=12,fc=1,f=2017-
+test_cases:
+- expected_values:
+    5SERIES_TOT_THERMAL_LOAD_VVT: 0
+  response: 612F1056258CB0000
+- expected_values:
+    5SERIES_TOT_THERMAL_LOAD_VVT: 66
+  response: 612F1056258CB0042
+- expected_values:
+    5SERIES_TOT_THERMAL_LOAD_VVT: 149
+  response: 612F1056258CB0095
+- expected_values:
+    5SERIES_TOT_THERMAL_LOAD_VVT: 213
+  response: 612F1056258CB00D5
